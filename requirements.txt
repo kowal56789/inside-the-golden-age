@@ -1,0 +1,20 @@
+# Only needed to run the analysis again. The website itself needs no packages.
+# Depth Anything 3 (depth.py, light_direction.py) and Okolors are installed separately, see README.md.
+
+# Download and image list
+requests
+pillow
+imagehash
+numpy
+
+# Attention and lines
+torch
+scipy
+matplotlib
+controlnet_aux
+git+https://github.com/matthias-k/DeepGaze.git
+
+# Experiments that are not used on the website
+opencv-python
+diffusers
+git+https://github.com/compphoto/Intrinsic

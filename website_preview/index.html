@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside the Golden Age</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Besley:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4efe6; --panel:#fbf8f2; --ink:#231c15; --muted:#6f6455; --line:#ddd3c3;
+  --accent:#9a5b22; --accent-ink:#fff8ee; --chip:#ece4d6; --stage:#e9e1d3;
+  --shadow:0 1px 2px rgba(40,28,15,.06),0 8px 24px rgba(40,28,15,.08);
+  --serif:Besley,"Century Schoolbook","TeX Gyre Schola",Georgia,serif;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#15110d; --panel:#1e1812; --ink:#efe6d8; --muted:#a8998a; --line:#3a2f25;
+  --accent:#d39a5c; --accent-ink:#1a120a; --chip:#2a2119; --stage:#0f0c09;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+}}
+:root[data-theme="dark"]{
+  --bg:#15110d; --panel:#1e1812; --ink:#efe6d8; --muted:#a8998a; --line:#3a2f25;
+  --accent:#d39a5c; --accent-ink:#1a120a; --chip:#2a2119; --stage:#0f0c09;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+@media (max-width:640px){.wrap{padding:0 16px}}
+
+/* header + stepper */
+header{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;gap:24px;height:64px}
+.brand{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:-.2px;cursor:pointer;white-space:nowrap}
+.brand i{color:var(--accent);font-style:normal}
+.steps{display:flex;gap:6px;margin-left:auto;list-style:none;padding:0}
+.steps li{display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:13px;color:var(--muted)}
+.steps li b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);font-size:11px;font-weight:600}
+.steps li.on{background:var(--chip);color:var(--ink)}
+.steps li.on b{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.steps li.soon{opacity:.55}
+.steps li.soon::after{content:"soon";font-size:10px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--line);border-radius:4px;padding:0 4px}
+@media (max-width:720px){.steps li span{display:none}.steps li.soon::after{display:none}}
+.menu{display:flex;gap:28px;margin-left:auto;list-style:none;padding:0;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+.menu a{text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:1px solid transparent}
+.menu a:hover,.menu a.on{color:var(--ink);border-color:var(--ink)}
+.menu .soon{color:var(--muted);opacity:.5;cursor:default}
+@media (max-width:640px){.menu{gap:16px;font-size:11px}.menu .soon{display:none}}
+/* landing: dark room, the collection drifting behind one big line of type */
+body.landing{background:#0c0a08;color:#f1ebe1}
+body.landing header{position:fixed;left:0;right:0;background:transparent;border-color:transparent;backdrop-filter:none}
+body.landing .brand{color:#f1ebe1}
+body.landing .menu a{color:rgba(241,235,225,.62)}
+body.landing .menu a:hover{color:#fff;border-color:#fff}
+body.landing .menu .soon{color:rgba(241,235,225,.4)}
+.landing-v{position:relative;height:100vh;min-height:560px;width:100vw;margin-left:calc(50% - 50vw);overflow:hidden;display:grid;place-items:center;text-align:center}
+.mosaic{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.mosaic .track{display:grid;grid-template-columns:repeat(var(--cols,5),1fr);gap:5vw 6vw;padding:0 6vw;animation:drift var(--dur,160s) linear infinite}
+.mosaic img{display:block;width:100%;aspect-ratio:1;object-fit:cover;opacity:0;transition:opacity 1.2s}
+.mosaic img.in{opacity:.6}
+.mosaic .track>:nth-child(odd){transform:translateY(4vw)}
+@keyframes drift{to{transform:translateY(-50%)}}
+@media (prefers-reduced-motion:reduce){.mosaic .track{animation:none}}
+@media (max-width:720px){.mosaic .track{--cols:3}}
+.landing-v::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 60% 50% at 50% 50%,rgba(12,10,8,.78),rgba(12,10,8,.25) 75%),linear-gradient(#0c0a08 0,transparent 18%,transparent 82%,#0c0a08)}
+.intro{position:relative;z-index:1;max-width:760px;padding:0 24px}
+.intro h1{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(52px,9vw,124px);line-height:.95;letter-spacing:-.035em}
+.intro h1 em{font-style:normal;color:#d9a866}
+.intro p{margin:26px auto 0;max-width:520px;font-size:16px;line-height:1.6;color:rgba(241,235,225,.72)}
+.choices{display:flex;justify-content:center;gap:40px;margin-top:38px;flex-wrap:wrap}
+.choice{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#f1ebe1;font-size:15px}
+.choice i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(241,235,225,.45);font-style:normal;transition:background .2s,color .2s,border-color .2s}
+.choice:hover i,.choice:focus-visible i{background:#f1ebe1;color:#0c0a08;border-color:#f1ebe1}
+.choice:focus-visible{outline:none}
+.choice.primary i{background:#d9a866;border-color:#d9a866;color:#0c0a08}
+.choice.primary:hover i{background:#f1ebe1;border-color:#f1ebe1}
+.about .choice{color:var(--ink);margin-top:34px}
+.about .choice i{border-color:var(--line)}
+@media (max-width:720px){.choices{flex-direction:column;align-items:center;gap:16px}}
+
+/* about */
+.about{max-width:760px;padding:48px 0 80px}
+.about .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.about h1{font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,50px);line-height:1.08;margin:8px 0 18px}
+.about h2{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;margin:44px 0 14px;padding-top:18px;border-top:1px solid var(--line)}
+.about p{font-size:16.5px;margin:0 0 12px}
+.about .lede{font-size:19px;color:var(--muted)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.trio div{border-left:2px solid var(--accent);padding-left:12px}
+.trio b{display:block;font-family:var(--serif);font-size:19px;font-weight:500}
+.trio span{font-size:14px;color:var(--muted)}
+.trio .soon{border-color:var(--line);opacity:.65}
+@media (max-width:640px){.trio{grid-template-columns:1fr}}
+.alist{display:grid;gap:14px}
+.alist div{display:grid;grid-template-columns:150px 1fr;gap:16px}
+.alist b{font-family:var(--serif);font-size:18px;font-weight:500;line-height:1.25}
+.alist small{display:block;font-size:12px;color:var(--muted);font-family:var(--sans);font-weight:400}
+.alist p{font-size:15px;color:var(--muted);margin:0}
+@media (max-width:640px){.alist div{grid-template-columns:1fr;gap:2px}}
+.about .go{display:inline-flex;margin-top:34px}
+
+/* gallery wall */
+.viewtg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.viewtg button{border:0;background:transparent;padding:6px 12px;font-size:12px;cursor:pointer;color:var(--muted)}
+.viewtg button[aria-pressed="true"]{background:var(--chip);color:var(--ink)}
+/* gallery strip: one long, quiet white wall; the painting in the middle comes forward */
+.room{position:relative;width:100vw;margin-left:calc(50% - 50vw);padding:10px 0 0;
+  background:linear-gradient(180deg,#fbfaf8 0,#f4f2ee 78%,#e4e1db 78.2%,#efede9 86%,#f6f5f2 100%)}
+:root[data-theme="dark"] .room{background:linear-gradient(180deg,#1b1815 0,#16130f 78%,#0b0907 78.2%,#100d0a 100%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .room{background:linear-gradient(180deg,#1b1815 0,#16130f 78%,#0b0907 78.2%,#100d0a 100%)}}
+.strip-x{display:flex;align-items:center;gap:clamp(56px,7vw,110px);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;
+  padding:40px 50vw 120px;height:max(440px,calc(100vh - 330px))}
+.strip-x::-webkit-scrollbar{display:none}
+.hang{flex:none;scroll-snap-align:center;border:0;background:none;padding:0;cursor:pointer;text-align:left;color:inherit;
+  display:flex;flex-direction:column;--s:.82;transform:scale(var(--s));transition:transform .35s cubic-bezier(.2,.7,.2,1);transform-origin:50% 45%}
+.hang img{display:block;height:var(--h);width:auto;max-width:none;background:#ddd;box-shadow:0 1px 1px rgba(0,0,0,.08),6px 10px 22px -6px rgba(20,14,8,.35)}
+.hang .cap{margin-top:18px;padding-left:6px;opacity:var(--o,.45);transition:opacity .35s;max-width:260px}
+.hang .cap b{display:block;font-size:13.5px;font-weight:600;line-height:1.3}
+.hang .cap span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.hang:focus-visible{outline:none}
+.hang:focus-visible img{outline:2px solid var(--accent);outline-offset:6px}
+.hang.empty{cursor:not-allowed}
+.hang.empty .ph{height:var(--h);aspect-ratio:4/5;border:1.5px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:13px}
+.hang.empty .plus{font-family:var(--serif);font-size:34px;line-height:1}
+.stripnav{position:absolute;left:0;right:0;bottom:36px;display:flex;align-items:center;justify-content:center;gap:22px;font-size:12.5px;letter-spacing:.12em;color:var(--muted);font-variant-numeric:tabular-nums}
+.stripnav button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-size:16px;color:var(--ink)}
+.stripnav button:hover{border-color:var(--ink)}
+.stripnav b{color:var(--ink);font-weight:500}
+@media (max-width:640px){.strip-x{gap:40px;height:500px}}
+
+/* choose view */
+.hero{padding:56px 0 28px;max-width:720px}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,52px);line-height:1.08;margin:0 0 14px}
+.hero p{color:var(--muted);font-size:17px;margin:0}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 22px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search{flex:1;min-width:180px;max-width:320px;margin-left:auto;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 16px;font:inherit;color:var(--ink)}
+.count{font-size:13px;color:var(--muted)}
+.grid{columns:4 240px;column-gap:18px;padding-bottom:64px}
+.card{break-inside:avoid;margin:0 0 18px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;display:block;width:100%;text-align:left;padding:0;transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:var(--shadow);outline:none}
+.card img{display:block;width:100%;height:auto;background:var(--stage)}
+.card .meta{padding:12px 14px 14px}
+.card .t{font-family:var(--serif);font-size:16px;font-weight:500;line-height:1.2;margin:0 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .a{font-size:13px;color:var(--muted)}
+.card .sw{display:flex;height:6px;margin-top:10px;border-radius:3px;overflow:hidden}
+.card .sw i{flex:1}
+.dots{display:flex;gap:4px;margin-top:8px;font-size:11px;color:var(--muted);align-items:center}
+.dots span{padding:1px 6px;border-radius:4px;background:var(--chip)}
+.dots span.off{opacity:.4;text-decoration:line-through}
+.upload{border:1.5px dashed var(--line);background:transparent;cursor:not-allowed;padding:28px 18px;text-align:center;color:var(--muted)}
+.upload:hover{transform:none;box-shadow:none}
+.upload .plus{font-size:30px;line-height:1;font-family:var(--serif)}
+.upload .t{color:var(--ink);-webkit-line-clamp:unset}
+.upload small{display:block;margin-top:6px;font-size:12px}
+.upload em{display:inline-block;margin-top:10px;font-style:normal;font-size:11px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+
+/* analysis view */
+.crumbs{display:flex;align-items:center;gap:10px;padding:18px 0 8px;font-size:13px;color:var(--muted)}
+.crumbs button{background:none;border:0;padding:0;cursor:pointer;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.crumbs .nav{margin-left:auto;display:flex;gap:6px}
+.crumbs .nav button{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.ttl{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:4px 0 18px}
+.ttl h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0}
+.ttl .by{color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;padding-bottom:64px;align-items:start}
+@media (max-width:960px){.layout{grid-template-columns:1fr}}
+.stagebox{background:var(--stage);border-radius:12px;padding:18px;position:sticky;top:84px}
+@media (max-width:960px){.stagebox{position:static}}
+.stage{position:relative;margin:0 auto;user-select:none;touch-action:none;aspect-ratio:var(--ar);width:min(100%,calc((100vh - 230px) * var(--arn,1)))}
+@media (max-width:960px){.stage{width:100%}}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.stage .ov{clip-path:inset(0 0 0 var(--cut,50%))}
+.stage .handle{position:absolute;top:0;bottom:0;left:var(--cut,50%);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.25);cursor:ew-resize}
+.stage .handle::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#fff;color:#222;display:grid;place-items:center;font-size:16px;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.stage.solo .ov,.stage.solo .handle{display:none}
+.stage .tag{position:absolute;top:10px;padding:2px 8px;border-radius:4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.55);color:#fff;pointer-events:none}
+.stage .tag.l{left:10px}.stage .tag.r{right:10px}
+.stage.solo .tag{display:none}
+.stagehint{text-align:center;font-size:12px;color:var(--muted);margin-top:10px;min-height:18px}
+.strip{display:flex;height:44px;border-radius:8px;margin-top:14px;gap:2px}
+.strip button{flex:var(--g,1) 1 0;min-width:10px;border:0;padding:0;cursor:pointer;position:relative;border-radius:3px;transition:transform .12s,box-shadow .12s}
+.strip button:hover::after,.strip button:focus-visible::after,.strip button.hl::after{content:attr(data-tip);position:absolute;left:50%;bottom:100%;transform:translate(-50%,-6px);background:var(--ink);color:var(--bg);font-size:11px;padding:2px 6px;border-radius:4px;white-space:nowrap;z-index:2}
+.strip button.on,.swatches button.on{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+.strip button.hl,.swatches button.hl{transform:translateY(-3px)}
+.stage canvas.pc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stage.picking{cursor:crosshair}
+.pick{position:absolute;pointer-events:none;display:flex;align-items:center;gap:8px;background:rgba(20,15,10,.85);color:#fff;font-size:14px;padding:6px 12px 6px 6px;border-radius:8px;white-space:nowrap;transform:translate(12px,12px);font-family:ui-monospace,Consolas,monospace}
+.pick i{width:28px;height:28px;border-radius:5px;border:1px solid rgba(255,255,255,.6)}
+.pmodes{display:flex;gap:6px;margin-top:10px}
+.pmodes button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer}
+.pmodes button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.clear{font-size:12px;margin-top:8px;background:none;border:0;padding:0;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+.lenses{display:flex;flex-direction:column;gap:10px}
+.lens{background:var(--panel);border:1px solid var(--line);border-radius:10px;text-align:left;padding:14px 16px;cursor:pointer;width:100%}
+.lens .hd{display:flex;align-items:center;gap:10px}
+.lens .n{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.lens h3{margin:0;font-family:var(--serif);font-size:19px;font-weight:500}
+.lens .src{margin-left:auto;font-size:11px;color:var(--muted)}
+.lens .bd{display:none;margin-top:8px;color:var(--muted);font-size:14px}
+.lens .bd p{margin:0 0 8px}
+.lens .bd .look{color:var(--ink);border-left:2px solid var(--accent);padding-left:10px;margin-top:10px}
+.lens[aria-expanded="true"]{border-color:var(--accent);box-shadow:var(--shadow)}
+.lens[aria-expanded="true"] .bd{display:block}
+.lens.missing{opacity:.6}
+.lens .na{font-size:12px;color:var(--accent);margin-top:6px}
+.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:10px}
+.swatches button{display:block;width:100%;border:0;border-radius:6px;aspect-ratio:1;cursor:pointer;position:relative;padding:0;transition:transform .12s,box-shadow .12s}
+.swatches span{display:block;font-size:10px;color:var(--muted);text-align:center;margin-top:3px;font-family:ui-monospace,Consolas,monospace;line-height:1.3}
+.swatches span b{display:block;color:var(--ink);font-weight:600;font-family:var(--sans)}
+.swatches span.hex{cursor:copy}
+.swatches span.hex:hover{color:var(--accent)}
+.next{margin-top:8px;border:1px dashed var(--line);border-radius:10px;padding:16px;color:var(--muted);font-size:14px}
+.next h3{margin:0 0 4px;font-family:var(--serif);font-size:19px;color:var(--ink);font-weight:500}
+.next button{margin-top:10px;border:0;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:8px 16px;font-weight:500;opacity:.45;cursor:not-allowed}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+[hidden]{display:none!important}
+</style>
+<link rel="stylesheet" href="paint.css?v=4">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand" id="home" role="link" tabindex="0">Inside the <i>Golden Age</i></div>
+    <nav aria-label="Main"><ul class="menu">
+      <li><a href="#/paintings" id="m-p">Paintings</a></li>
+      <li><a href="#/about" id="m-a">About</a></li>
+      <li><a href="#/paint" id="m-t">Paint</a></li>
+    </ul></nav>
+    <button class="themebtn" id="theme" type="button"></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- 0 · landing -->
+  <section id="landing" class="landing-v">
+    <div class="mosaic" aria-hidden="true"><div class="track" id="mosaic"></div></div>
+    <div class="intro">
+      <h1>Look closer<em>.</em></h1>
+      <p>Dutch Golden Age paintings, taken apart — their colours, their depth, where your eye goes and the drawing underneath — so you can paint one yourself.</p>
+      <div class="choices">
+        <a class="choice primary" href="#/paintings"><i>↗</i><span id="nCount">Pick your painting</span></a>
+        <a class="choice" href="#/about"><i>↗</i>About the website</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section id="about" class="about" hidden>
+    <div class="kicker">About</div>
+    <h1>Look closer, then paint it yourself.</h1>
+    <p class="lede">Inside the Golden Age takes a Dutch 17th-century painting apart for you — its colours, its space, where your eye goes and the drawing underneath — and then guides you, step by step, to recreate it.</p>
+    <h2>How it works</h2>
+    <div class="trio">
+      <div><b>1 · Choose</b><span>Pick a painting from the collection.</span></div>
+      <div><b>2 · Understand</b><span>Switch between five lenses and compare them with the original.</span></div>
+      <div><b>3 · Paint</b><span>Paint it by hand in five steps built from the analysis. A first prototype.</span></div>
+    </div>
+    <h2>The five lenses</h2>
+    <div class="alist" id="alist"></div>
+    <h2>Where the paintings come from</h2>
+    <p>Public-domain images from the Rijksmuseum, the Metropolitan Museum of Art, the Art Institute of Chicago and Wikimedia Commons. Every analysis is computed automatically, so treat it as a way to look — not as the final word.</p>
+    <a class="choice primary" href="#/paintings"><i>↗</i>Pick your painting</a>
+  </section>
+
+  <!-- 1 · choose -->
+  <section id="choose" hidden>
+    <div class="hero">
+      <h1>The collection</h1>
+    </div>
+    <div class="tools">
+      <button class="chip" data-f="all" aria-pressed="true">All</button>
+      <button class="chip" data-f="full" aria-pressed="false">Fully analysed</button>
+      <div class="viewtg" role="group" aria-label="Layout"><button data-v="wall" aria-pressed="true">Gallery</button><button data-v="grid" aria-pressed="false">Cards</button></div>
+      <span class="count" id="count"></span>
+      <input class="search" id="q" type="search" placeholder="Search title or artist" aria-label="Search paintings">
+    </div>
+    <div class="room" id="room">
+      <div class="strip-x" id="strip-x"></div>
+      <div class="stripnav"><button id="sl" aria-label="Previous painting">←</button><span><b id="spos">01</b> / <span id="stot">50</span></span><button id="sr" aria-label="Next painting">→</button></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- 2 · understand -->
+  <section id="analyse" hidden>
+    <div class="crumbs">
+      <button id="back">← All paintings</button>
+      <div class="nav"><button id="prev" aria-label="Previous painting">‹ Prev</button><button id="nxt" aria-label="Next painting">Next ›</button></div>
+    </div>
+    <div class="ttl"><h2 id="title"></h2><span class="by" id="artist"></span></div>
+    <div class="layout">
+      <div class="stagebox">
+        <div class="stage solo" id="stage">
+          <img id="base" alt="">
+          <img id="ov" class="ov" alt="">
+          <canvas id="pc" class="pc" hidden></canvas>
+          <div class="pick" id="pick" hidden><i></i><span></span></div>
+          <div class="handle" id="handle"></div>
+          <span class="tag l">Painting</span><span class="tag r" id="tagr"></span>
+        </div>
+        <div class="stagehint" id="hint"></div>
+        <div class="strip" id="strip"></div>
+      </div>
+      <div>
+        <div class="lenses" id="lenses"></div>
+        <div class="next">
+          <h3>3 · Paint it <span class="proto">Prototype</span></h3>
+          A tutorial for painting by hand, in five steps built from this analysis: sketch, darks, background, foreground and light.
+          <br><button class="ready" id="startPaint">Start painting</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- 3 · paint: built by paint.js -->
+  <section id="paint" hidden></section>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>/* always load the current names, never a saved copy */document.write('<script src="data.js?t=' + Date.now() + '"><\/script>')</script>
+<script src="paint.js?v=4"></script>
+<script>
+const P = window.PAINTINGS || [];
+const $ = s => document.querySelector(s);
+P.forEach(p => p.shapes = p.palette.length ? p.painting : "");
+const FULL = p => p.palette.length && p.depth && p.gaze && p.lineart;
+
+const LENSES = [
+  {key:"palette", name:"Colour", src:"okolors",
+   text:"The ten colours that hold the painting together, found by grouping every pixel in a perceptual colour space (Oklab), so colours that look alike to us end up together.",
+   look:"Notice how few strong colours there are. Most Golden Age painters built whole scenes from earth tones — ochres, umbers, greys — and saved one or two vivid notes for the focal point."},
+  {key:"depth", name:"Depth", src:"Depth Anything 3", tag:"Depth",
+   text:"An estimate of how far away each part of the scene is. Dark is close to you, light is far away.",
+   look:"Find the layers: foreground, middle ground, background. Painters push things back with paler, cooler, softer paint — drag the slider and see where the painting changes depth."},
+  {key:"gaze", name:"Attention", src:"DeepGaze IIE", tag:"Attention",
+   text:"A prediction of where people look first. The brighter the glow, the more eyes are expected to land there in the first seconds.",
+   look:"Compare the glow with the light in the painting. Faces, bright edges and strong contrast pull the eye — that is usually exactly where the artist wanted you to look."},
+  {key:"lineart", name:"Lines", src:"ControlNet Lineart", tag:"Lines",
+   text:"The painting turned back into a drawing: outlines, folds and contours, without colour or light.",
+   look:"This is roughly the sketch you'd start from. Look at how much of the picture is defined by line versus by soft transitions of tone."},
+  {key:"shapes", name:"Layers", src:"from the colours", tag:"Layers",
+   text:"The painting reduced to a few flat colours. Similar colours are merged and small specks are removed, so each colour becomes one clear layer.",
+   look:"Lower the number of colours until the picture almost falls apart. The layers that survive are the ones to paint first."},
+];
+const SOON = ["Light", "Composition", "Geometry"];
+
+let list = P.slice(), filter = "all", query = "", cur = null, lens = "palette";
+let view = localStorage.getItem("view") || "wall";
+
+/* ---------- landing + about ---------- */
+/* landing mosaic: the collection drifting upward; the list is doubled so the loop is seamless */
+(function(){
+  const thumbs = P.map(p => p.thumb || p.painting).sort(() => Math.random() - .5).slice(0, 20);
+  const t = $("#mosaic");
+  t.innerHTML = thumbs.concat(thumbs).map(s => `<img src="${s}" alt="" decoding="async">`).join("");
+  t.querySelectorAll("img").forEach(im => {
+    const show = () => im.classList.add("in");
+    if (im.complete && im.naturalWidth) show(); else im.onload = show;
+  });
+})();
+$("#alist").innerHTML = LENSES.map(l =>
+  `<div><b>${l.name}<small>${l.src}</small></b><p>${l.text}</p></div>`).join("") + SOON.map(n => `<div class="soon"><b>${n}</b><p>Coming soon</p></div>`).join("");
+
+/* every painting is named: artist, year, title, source */
+const by = p => [p.artist, p.year].filter(Boolean).join(", ");
+const work = p => [p.title, p.source].filter(Boolean).join(", ");
+const fullName = p => [by(p), work(p)].filter(Boolean).join(", ");
+
+/* ---------- choose ---------- */
+function renderGrid(){
+  const q = query.trim().toLowerCase();
+  list = P.filter(p => (filter === "all" || FULL(p)) &&
+    (!q || fullName(p).toLowerCase().includes(q)));
+  $("#count").textContent = `${list.length} painting${list.length === 1 ? "" : "s"}`;
+  const g = $("#grid"); g.innerHTML = "";
+  document.querySelectorAll("[data-v]").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === view));
+  $("#room").hidden = view !== "wall"; g.hidden = view === "wall";
+  if (view === "wall") return renderWall();
+  const up = document.createElement("button");
+  up.className = "card upload"; up.disabled = true; up.title = "Coming soon";
+  up.innerHTML = `<div class="plus">+</div><div class="t">Add your own painting</div>
+    <small>Dutch Golden Age paintings only, for now.</small><em>Coming soon</em>`;
+  g.appendChild(up);
+  for (const p of list){
+    const c = document.createElement("button");
+    c.className = "card";
+    c.setAttribute("aria-label", fullName(p));
+    const has = k => k === "palette" ? p.palette.length : p[k];
+    c.innerHTML = `<img loading="lazy" src="${p.thumb || p.painting}" width="${p.w}" height="${p.h}" alt="">
+      <div class="meta"><div class="t"></div><div class="a"></div>
+      <div class="sw">${p.palette.map(h => `<i style="background:${h}"></i>`).join("")}</div>
+      <div class="dots">${LENSES.map(l => `<span class="${has(l.key) ? "" : "off"}">${l.name}</span>`).join("")}</div></div>`;
+    c.querySelector(".t").textContent = by(p);
+    c.querySelector(".a").textContent = work(p);
+    c.onclick = () => go(p.id);
+    g.appendChild(c);
+  }
+}
+/* gallery strip: paintings hang in one row along a wall, sized so they feel like
+   different-sized canvases (similar area, small per-painting variation) */
+const hashN = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return (h % 1000) / 1000; };
+function renderWall(){
+  const s = $("#strip-x"); s.innerHTML = "";
+  const base = Math.min(300, Math.max(190, innerHeight * .36));
+  for (const p of list){
+    const r = p.w / p.h;
+    const h = Math.round(Math.min(base * 1.3, innerWidth * .66 / r, Math.max(base * .62, base / Math.sqrt(r) * (.88 + hashN(p.id) * .24))));
+    const c = document.createElement("button");
+    c.className = "hang"; c.style.setProperty("--h", h + "px");
+    c.setAttribute("aria-label", fullName(p));
+    c.innerHTML = `<img loading="lazy" src="${p.thumb || p.painting}" width="${Math.round(h * r)}" height="${h}" alt=""><div class="cap"><b></b><span></span></div>`;
+    c.querySelector("b").textContent = by(p);
+    c.querySelector("span").textContent = work(p);
+    c.onclick = () => { if (c.classList.contains("focus")) go(p.id); else centerOn(c); };
+    s.appendChild(c);
+  }
+  const up = document.createElement("button");
+  up.className = "hang empty"; up.disabled = true; up.title = "Coming soon"; up.style.setProperty("--h", Math.round(base) + "px");
+  up.innerHTML = `<div class="ph"><div><div class="plus">+</div>Your painting here<br><small>coming soon</small></div></div><div class="cap"><b>Add your own</b><span>Coming soon</span></div>`;
+  s.appendChild(up);
+  $("#stot").textContent = String(list.length).padStart(2, "0");
+  delete s.dataset.placed; placeStrip();
+}
+/* once the wall is visible: start with the first painting in the middle */
+function placeStrip(){
+  requestAnimationFrame(() => {
+    const s = $("#strip-x");
+    if (!s.offsetWidth) return;
+    if (!s.dataset.placed && s.firstElementChild){
+      const c = s.firstElementChild;
+      s.scrollLeft = c.offsetLeft + c.offsetWidth / 2 - s.clientWidth / 2;
+      s.dataset.placed = 1;
+    }
+    focusStrip();
+  });
+}
+function focusStrip(){
+  const s = $("#strip-x"), mid = s.getBoundingClientRect().left + s.clientWidth / 2;
+  let best = null, bd = 1e9, bi = 0;
+  [...s.children].forEach((c, i) => {
+    const r = c.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
+    const k = Math.max(0, 1 - d / (s.clientWidth * .45));
+    c.style.setProperty("--s", (.8 + .2 * k).toFixed(3));
+    c.style.setProperty("--o", (.35 + .65 * k).toFixed(3));
+    if (d < bd){ bd = d; best = c; bi = i; }
+    c.classList.remove("focus");
+  });
+  if (best) best.classList.add("focus");
+  $("#spos").textContent = String(Math.min(bi + 1, list.length)).padStart(2, "0");
+}
+function centerOn(c){
+  const s = $("#strip-x");
+  s.scrollTo({left: c.offsetLeft + c.offsetWidth / 2 - s.clientWidth / 2, behavior: "smooth"});
+}
+function stepStrip(d){
+  focusStrip();
+  const s = $("#strip-x"), items = [...s.children], i = items.findIndex(c => c.classList.contains("focus"));
+  const n = items[Math.min(items.length - 1, Math.max(0, i + d))]; if (n) centerOn(n);
+}
+(function(){
+  const s = $("#strip-x"); let raf = 0;
+  s.addEventListener("scroll", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(focusStrip); }, {passive: true});
+  // a normal mouse wheel walks along the wall
+  s.addEventListener("wheel", e => {
+    if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+    const max = s.scrollWidth - s.clientWidth;
+    if ((e.deltaY < 0 && s.scrollLeft <= 0) || (e.deltaY > 0 && s.scrollLeft >= max - 1)) return;
+    e.preventDefault(); s.scrollLeft += e.deltaY;
+  }, {passive: false});
+  $("#sl").onclick = () => stepStrip(-1);
+  $("#sr").onclick = () => stepStrip(1);
+  addEventListener("resize", () => { if (!$("#choose").hidden && view === "wall") renderWall(); });
+})();
+document.querySelectorAll("[data-v]").forEach(b => b.onclick = () => {
+  view = b.dataset.v; localStorage.setItem("view", view); renderGrid();
+});
+document.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+  filter = b.dataset.f;
+  document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b));
+  renderGrid();
+});
+$("#q").oninput = e => { query = e.target.value; renderGrid(); };
+
+/* ---------- analyse ---------- */
+const lum = h => { const n = parseInt(h.slice(1), 16); return .2126*(n>>16) + .7152*(n>>8&255) + .0722*(n&255); };
+
+function renderPainting(){
+  const p = cur;
+  $("#title").textContent = by(p);
+  $("#artist").textContent = work(p);
+  $("#stage").style.setProperty("--ar", `${p.w} / ${p.h}`);
+  $("#stage").style.setProperty("--arn", (p.w / p.h).toFixed(4));
+  $("#base").src = p.painting;
+  $("#base").alt = fullName(p);
+  const sorted = p.palette.slice().sort((a, b) => lum(a) - lum(b));
+  $("#lenses").innerHTML = LENSES.map((l, i) => {
+    const have = l.key === "palette" ? p.palette.length : p[l.key];
+    const sw = l.key === "palette" && have
+      ? `<div class="pmodes"><button data-m="0" aria-pressed="true">Original</button><button data-m="1" aria-pressed="false">Only these colours</button></div>
+         <div class="swatches" id="sws"></div><button class="clear" id="clr" hidden>Show all colours</button>` : l.key === "shapes" && have ? Paint.lensControls() : "";
+    return `<div class="lens${have ? "" : " missing"}" data-k="${l.key}" role="button" tabindex="0" aria-expanded="false">
+      <div class="hd"><span class="n">0${i + 1}</span><h3>${l.name}</h3><span class="src">${l.src}</span></div>
+      <div class="bd"><p>${l.text}</p>${have ? sw + `<p class="look">${l.look}</p>` : `<div class="na">Not analysed for this painting yet.</div>`}</div>
+    </div>`;
+  }).join("") + SOON.map((n, i) => `
+    <div class="lens-soon"><span class="n">0${LENSES.length + i + 1}</span><h3>${n}</h3><span class="src">Coming soon</span></div>`).join("");
+  document.querySelectorAll(".lens").forEach(el => {
+    el.onclick = e => { if (!e.target.closest("[data-i],[data-m],[data-sh],.hex,.clear")) setLens(el.dataset.k); };
+    el.onkeydown = e => { if (e.target === el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); setLens(el.dataset.k); } };
+  });
+  document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
+    posterize = b.dataset.m === "1";
+    document.querySelectorAll("[data-m]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    drawPal();
+  });
+  Paint.wireLens(p, $("#ov"), t => { if (lens === "shapes" && cur === p) $("#hint").textContent = t; });
+  const clr = $("#clr"); if (clr) clr.onclick = () => { sel = -1; markSwatches(); drawPal(); };
+
+  pal = null; palFailed = false; sel = -1; hov = -1; posterize = false;
+  palCols = sorted.map(h => ({hex: h, rgb: hexRgb(h), pct: null}));
+  renderSwatches();
+  setLens(lens);
+  analysePalette(p).then(r => {
+    if (cur !== p) return;
+    if (!r){ palFailed = true; updateHint(); return; }
+    pal = r; palCols = r.cols;
+    renderSwatches(); drawPal();
+  });
+}
+
+/* ---------- interactive palette ---------- */
+let pal = null, palFailed = false, palCols = [], sel = -1, hov = -1, posterize = false, overPainting = false;
+const hexRgb = h => { const n = parseInt(h.slice(1), 16); return [n >> 16, n >> 8 & 255, n & 255]; };
+const LIN = new Float32Array(256).map((_, i) => { const c = i / 255; return c <= .04045 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4; });
+function oklab(r, g, b){
+  r = LIN[r]; g = LIN[g]; b = LIN[b];
+  const l = Math.cbrt(.4122214708*r + .5363325363*g + .0514459929*b);
+  const m = Math.cbrt(.2119034982*r + .6806995451*g + .1073969566*b);
+  const s = Math.cbrt(.0883024619*r + .2817188376*g + .6299787005*b);
+  return [.2104542553*l + .793617785*m - .0040720468*s,
+          1.9779984951*l - 2.428592205*m + .4505937099*s,
+          .0259040371*l + .7827717662*m - .808675766*s];
+}
+
+/* every pixel -> nearest palette colour (in Oklab, like okolors) */
+function analysePalette(p){
+  return new Promise(res => {
+    const im = new Image();
+    im.onload = () => {
+      const W = Math.min(560, im.naturalWidth), H = Math.round(W * im.naturalHeight / im.naturalWidth);
+      const c = document.createElement("canvas"); c.width = W; c.height = H;
+      const x = c.getContext("2d", {willReadFrequently: true}); x.drawImage(im, 0, 0, W, H);
+      let d; try { d = x.getImageData(0, 0, W, H).data; } catch (e) { return res(null); }
+      const cols = palCols.map(c => ({...c, lab: oklab(...c.rgb), n: 0}));
+      const labels = new Uint8Array(W * H);
+      for (let i = 0, j = 0; i < labels.length; i++, j += 4){
+        const [L, A, B] = oklab(d[j], d[j + 1], d[j + 2]);
+        let best = 0, bd = 1e9;
+        for (let k = 0; k < cols.length; k++){
+          const q = cols[k].lab, dd = (L - q[0]) ** 2 + (A - q[1]) ** 2 + (B - q[2]) ** 2;
+          if (dd < bd){ bd = dd; best = k; }
+        }
+        labels[i] = best; cols[best].n++;
+      }
+      cols.forEach(c => c.pct = c.n / labels.length * 100);
+      res({W, H, d, labels, cols});
+    };
+    im.onerror = () => res(null);
+    im.src = p.painting;
+  });
+}
+
+const fmt = v => v == null ? "" : v < 1 ? "<1%" : Math.round(v) + "%";
+function renderSwatches(){
+  const strip = $("#strip"), sws = $("#sws");
+  strip.innerHTML = palCols.map((c, i) =>
+    `<button data-i="${i}" style="background:${c.hex};--g:${c.pct == null ? 1 : Math.max(c.pct, .5)}" data-tip="${c.hex}${c.pct == null ? "" : " · " + fmt(c.pct)}" aria-label="Show where ${c.hex} is used"></button>`).join("");
+  if (sws) sws.innerHTML = palCols.map((c, i) =>
+    `<div><button data-i="${i}" style="background:${c.hex}" aria-label="Show where ${c.hex} is used"></button><span class="hex" data-hex="${c.hex}" title="Copy">${c.pct == null ? "" : `<b>${fmt(c.pct)}</b>`}${c.hex}</span></div>`).join("");
+  document.querySelectorAll("[data-i]").forEach(b => {
+    const i = +b.dataset.i;
+    b.onmouseenter = () => { hov = i; markSwatches(); drawPal(); };
+    b.onmouseleave = () => { hov = -1; markSwatches(); drawPal(); };
+    b.onfocus = b.onmouseenter; b.onblur = b.onmouseleave;
+    b.onclick = e => { e.stopPropagation(); sel = sel === i ? -1 : i; markSwatches(); drawPal(); };
+  });
+  document.querySelectorAll(".hex").forEach(s => s.onclick = e => { e.stopPropagation(); copy(s.dataset.hex); });
+  markSwatches();
+}
+function markSwatches(hl = -1){
+  document.querySelectorAll("[data-i]").forEach(b => {
+    b.classList.toggle("on", +b.dataset.i === sel);
+    b.classList.toggle("hl", +b.dataset.i === hl);
+  });
+  const clr = $("#clr"); if (clr) clr.hidden = sel < 0;
+}
+
+/* draw the painting with one colour lit up, or in palette colours only */
+function drawPal(){
+  const cv = $("#pc"), s = hov >= 0 ? hov : sel;
+  if (lens !== "palette" || !pal || overPainting || (s < 0 && !posterize)){ cv.hidden = true; updateHint(); return; }
+  cv.hidden = false;
+  if (cv.width !== pal.W || cv.height !== pal.H){ cv.width = pal.W; cv.height = pal.H; }
+  const ctx = cv.getContext("2d"), out = ctx.createImageData(pal.W, pal.H), o = out.data, d = pal.d, L = pal.labels;
+  for (let i = 0, j = 0; i < L.length; i++, j += 4){
+    const k = L[i];
+    let r, g, b;
+    if (posterize){ [r, g, b] = pal.cols[k].rgb; } else { r = d[j]; g = d[j + 1]; b = d[j + 2]; }
+    if (s >= 0 && k !== s){ const y = (.3*r + .59*g + .11*b) * .28 + 14; r = g = b = y; }
+    o[j] = r; o[j + 1] = g; o[j + 2] = b; o[j + 3] = 255;
+  }
+  ctx.putImageData(out, 0, 0);
+  updateHint();
+}
+function updateHint(){
+  if (lens !== "palette") return;
+  const s = hov >= 0 ? hov : sel;
+  $("#hint").textContent = palFailed ? (location.protocol === "file:" ?
+      "Colour picking needs the site to run on a local server: open it with start_website.bat" :
+      "Couldn't read this painting's colours") :
+    !pal ? "Reading the colours…" :
+    s >= 0 ? `${pal.cols[s].hex} covers about ${fmt(pal.cols[s].pct)} of the painting` :
+    "Hover a colour to see where it lives · hover the painting to pick a colour";
+}
+
+/* hover the painting -> which palette colour is this? */
+(function(){
+  const st = $("#stage"), pk = $("#pick");
+  st.addEventListener("pointermove", e => {
+    if (lens !== "palette" || !pal){ pk.hidden = true; return; }
+    // pointing at the painting: show the original so you can see what you point at
+    if (!overPainting){ overPainting = true; drawPal(); }
+    const r = st.getBoundingClientRect();
+    const x = Math.floor((e.clientX - r.left) / r.width * pal.W), y = Math.floor((e.clientY - r.top) / r.height * pal.H);
+    if (x < 0 || y < 0 || x >= pal.W || y >= pal.H){ pk.hidden = true; return; }
+    const k = pal.labels[y * pal.W + x], c = pal.cols[k];
+    pk.hidden = false;
+    pk.style.left = (e.clientX - r.left) + "px"; pk.style.top = (e.clientY - r.top) + "px";
+    if (e.clientX - r.left > r.width - 240) pk.style.transform = "translate(calc(-100% - 12px),12px)"; else pk.style.transform = "";
+    if (k === sel){
+      // pointing inside the selected colour: show that palette colour
+      pk.querySelector("i").style.background = c.hex;
+      pk.querySelector("span").textContent = `${c.hex} · ${fmt(c.pct)}`;
+    } else {
+      // otherwise show the painting's actual colour under the pointer
+      const j = (y * pal.W + x) * 4;
+      const hex = "#" + [pal.d[j], pal.d[j + 1], pal.d[j + 2]].map(v => v.toString(16).padStart(2, "0")).join("");
+      pk.querySelector("i").style.background = hex;
+      pk.querySelector("span").textContent = `${hex} ≈ ${c.hex}`;
+    }
+    markSwatches(k);
+  });
+  st.addEventListener("pointerleave", () => { pk.hidden = true; overPainting = false; markSwatches(); drawPal(); });
+  st.addEventListener("click", e => {
+    if (lens !== "palette" || !pal) return;
+    const r = st.getBoundingClientRect();
+    const x = Math.floor((e.clientX - r.left) / r.width * pal.W), y = Math.floor((e.clientY - r.top) / r.height * pal.H);
+    const k = pal.labels[y * pal.W + x];
+    sel = sel === k ? -1 : k; markSwatches(k); drawPal();
+  });
+})();
+
+function setLens(k){
+  lens = k;
+  const p = cur, l = LENSES.find(x => x.key === k);
+  document.querySelectorAll(".lens").forEach(el => el.setAttribute("aria-expanded", el.dataset.k === k));
+  const st = $("#stage"), img = p[k];
+  if (k !== "palette" && img){
+    $("#ov").src = img; $("#ov").alt = `${l.name} map`;
+    $("#tagr").textContent = l.tag;
+    st.classList.remove("solo");
+    $("#hint").textContent = "Drag across the picture to compare";
+    if (k === "shapes") Paint.drawShapes(p, $("#ov"), t => { if (lens === "shapes" && cur === p) $("#hint").textContent = t; });
+  } else {
+    st.classList.add("solo");
+    if (k !== "palette") $("#hint").textContent = `${l.name} isn't ready for this painting yet`;
+  }
+  st.classList.toggle("picking", k === "palette");
+  $("#pick").hidden = true;
+  $("#strip").hidden = k !== "palette";
+  drawPal();
+}
+
+/* split slider */
+(function(){
+  const st = $("#stage"); let drag = false;
+  const move = e => {
+    const r = st.getBoundingClientRect();
+    const x = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1);
+    st.style.setProperty("--cut", (x * 100).toFixed(2) + "%");
+  };
+  st.addEventListener("pointerdown", e => { if (st.classList.contains("solo")) return; drag = true; st.setPointerCapture(e.pointerId); move(e); });
+  st.addEventListener("pointermove", e => drag && move(e));
+  st.addEventListener("pointerup", () => drag = false);
+  st.addEventListener("pointercancel", () => drag = false);
+})();
+
+function copy(hex){
+  const t = $("#toast");
+  const done = () => { t.textContent = `Copied ${hex}`; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 1200); };
+  try { navigator.clipboard.writeText(hex).then(done, done); } catch (e) { done(); }
+}
+
+/* ---------- routing ---------- */
+function go(id){ location.hash = id ? `#/p/${id}` : "#/paintings"; }
+function route(){
+  const h = location.hash, m = h.match(/^#\/p\/(.+)$/), pt = h.match(/^#\/paint\/(.+)$/), toPaint = pt && P.find(p => p.id === pt[1]);
+  if (h === "#/paint"){ // the menu: continue the last painting, or choose one first
+    const last = localStorage.getItem("lastPaint");
+    return location.replace(P.some(p => p.id === last) ? "#/paint/" + last : "#/paintings");
+  }
+  cur = m ? P.find(p => p.id === m[1]) : null;
+  const page = cur ? "analyse" : toPaint ? "paint" : h === "#/paintings" ? "choose" : h === "#/about" ? "about" : "landing";
+  for (const s of ["landing", "about", "choose", "analyse", "paint"]) $("#" + s).hidden = s !== page;
+  document.body.classList.toggle("landing", page === "landing");
+  $("#m-p").classList.toggle("on", page === "choose" || page === "analyse");
+  $("#m-a").classList.toggle("on", page === "about");
+  $("#m-t").classList.toggle("on", page === "paint");
+  if (toPaint) Paint.open(toPaint); else Paint.close();
+  if (cur){ $("#stage").style.setProperty("--cut", "50%"); renderPainting(); }
+  if (page === "choose" && view === "wall") placeStrip();
+  document.title = cur ? `${fullName(cur)} · Inside the Golden Age` :
+    toPaint ? `Paint ${toPaint.title} · Inside the Golden Age` :
+    page === "about" ? "About · Inside the Golden Age" :
+    page === "choose" ? "Paintings · Inside the Golden Age" : "Inside the Golden Age";
+  window.scrollTo(0, 0);
+}
+function step(d){
+  const seq = list.length ? list : P;
+  let i = seq.indexOf(cur); if (i < 0) i = 0;
+  go(seq[(i + d + seq.length) % seq.length].id);
+}
+$("#back").onclick = () => go(null);
+$("#startPaint").onclick = () => location.hash = `#/paint/${cur.id}`;
+(function(){ // light or dark, remembered
+  const b = $("#theme"), dark = () => (document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light")) === "dark";
+  const show = () => { b.title = dark() ? "Switch to light mode" : "Switch to dark mode"; b.setAttribute("aria-label", b.title); };
+  b.onclick = () => { const t = dark() ? "light" : "dark"; document.documentElement.dataset.theme = t; localStorage.setItem("theme", t); show(); };
+  show();
+})();
+$("#home").onclick = () => location.hash = "#/";
+$("#home").onkeydown = e => { if (e.key === "Enter") location.hash = "#/"; };
+$("#prev").onclick = () => step(-1);
+$("#nxt").onclick = () => step(1);
+document.addEventListener("keydown", e => {
+  if (e.target.matches("input")) return;
+  if (!cur && !$("#choose").hidden && view === "wall"){
+    if (e.key === "ArrowLeft") stepStrip(-1);
+    if (e.key === "ArrowRight") stepStrip(1);
+    if (e.key === "Enter" && e.target === document.body){ const f = $("#strip-x .hang.focus:not(.empty)"); if (f) f.click(); }
+    return;
+  }
+  if (!cur) return;
+  if (e.key === "ArrowLeft") step(-1);
+  if (e.key === "ArrowRight") step(1);
+  if (e.key === "Escape") go(null);
+});
+window.addEventListener("hashchange", route);
+renderGrid(); route();
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+/* Shapes lens and painting tutorial. Uses the colours defined in index.html. */
+.themebtn{margin:0 -9px 0 auto;width:40px;height:40px;flex:none;padding:0;border:0;background:none;cursor:pointer;color:var(--ink);display:grid;place-items:center}
+.themebtn::before{content:"";width:22px;height:22px;box-sizing:border-box;border-radius:50%;border:1.5px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%);transition:transform .3s}
+:root[data-theme="dark"] .themebtn::before{transform:rotate(180deg)}
+@media (prefers-reduced-motion:reduce){.themebtn::before{transition:none}}
+.themebtn:hover{color:var(--accent)}
+body.landing .themebtn{display:none}
+.shrow{display:flex;align-items:center;gap:10px;margin-top:10px;color:var(--ink);font-size:13px}
+.shrow input[type=range]{flex:1;min-width:0;accent-color:var(--accent)}
+.next button.ready{opacity:1;cursor:pointer}
+.next button.ready:hover{background:var(--ink);color:var(--bg)}
+
+.pt-steps{display:flex;gap:4px;list-style:none;margin:0 0 18px;padding:0;overflow-x:auto;scrollbar-width:none}
+.pt-steps li{flex:1 0 auto}
+.pt-steps button{width:100%;text-align:left;border:0;border-top:3px solid var(--line);background:none;padding:8px 10px 6px 0;cursor:pointer;color:var(--muted);font-size:13px;white-space:nowrap}
+.pt-steps button:hover{color:var(--ink)}
+.pt-steps .done button{border-color:var(--accent)}
+.pt-steps [aria-current] button{border-color:var(--ink);color:var(--ink);font-weight:600}
+.pt-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start;padding-bottom:56px}
+.pt-board{background:var(--stage);border-radius:12px;padding:12px;position:sticky;top:76px}
+.pt-side button.b,.pt-dlg button{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 13px;font-size:13px;cursor:pointer;white-space:nowrap}
+.pt-side button.b:hover:not(:disabled),.pt-dlg button:hover{border-color:var(--ink)}
+.pt-side button.b[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pt-view{overflow:auto;max-height:calc(100vh - 230px);min-height:260px;display:grid;place-items:center}
+.pt-view canvas{display:block;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.pt-foot{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:10px;font-size:12.5px;color:var(--muted);align-items:center}
+.pt-foot .push{margin-left:auto}
+.pt-foot label{display:flex;gap:6px;align-items:center}
+.pt-foot input{accent-color:var(--accent)}
+.pt-side h2{font-family:var(--serif);font-weight:500;font-size:28px;line-height:1.15;margin:0 0 10px}
+.pt-side h3{font-size:14px;font-weight:600;margin:22px 0 8px}
+.pt-side p{margin:0 0 10px}
+.pt-side .tip{color:var(--muted);font-size:14px}
+.pt-side ol{margin:0 0 12px;padding-left:20px}
+.pt-side li{margin-bottom:6px}
+.pt-cols{display:flex;flex-direction:column;gap:2px}
+.pt-cols button{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center;text-align:left;border:1px solid transparent;background:none;border-radius:8px;padding:5px;cursor:pointer;font-size:13px;line-height:1.35}
+.pt-cols button:hover{background:var(--chip)}
+.pt-cols button[aria-pressed="true"]{border-color:var(--ink)}
+.pt-cols i{width:34px;height:34px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+.pt-cols small{display:block;color:var(--muted);font-size:12px}
+.pt-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pt-side .go{border:0;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:9px 18px;font-weight:500;cursor:pointer}
+.pt-side .go:hover{background:var(--ink);color:var(--bg)}
+.pt-dlg{border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:24px;width:min(460px,calc(100vw - 32px));box-shadow:var(--shadow)}
+.pt-dlg::backdrop{background:rgba(12,10,8,.55)}
+.pt-dlg h2{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}
+.pt-dlg .r{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}
+.pt-dlg select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+.pt-dlg .pt-btns{justify-content:flex-end;margin-top:22px}
+.pt-dlg button.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (max-width:960px){.pt-layout{grid-template-columns:minmax(0,1fr)}.pt-board{position:static}.pt-view{max-height:70vh}}
+@media (max-width:700px){.pt-steps button{padding-right:14px}}
+@media (max-width:640px){body:not(.landing) header .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;gap:2px 16px}body:not(.landing) header nav{order:3;width:100%}}
+.pt-side button.b:disabled{opacity:.55;cursor:default}
+.proto{display:inline-block;font:600 11px/1 var(--sans);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 9px;vertical-align:middle}
+.pt-proto{margin:0 0 18px;font-size:14px;color:var(--muted)}
+.pt-proto .proto{margin-right:6px}
+.lens-soon{display:flex;align-items:center;gap:10px;border:1px dashed var(--line);border-radius:10px;padding:14px 16px;color:var(--muted)}
+.lens-soon h3{margin:0;font-family:var(--serif);font-size:19px;font-weight:500}
+.lens-soon .n,.lens-soon .src{font-size:11px}
+.lens-soon .src{margin-left:auto}
+.alist .soon{opacity:.65}

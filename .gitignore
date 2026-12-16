@@ -1,0 +1,43 @@
+# Python environments and caches
+env/
+venv/
+.venv/
+*env312/
+models_env/
+__pycache__/
+*.pyc
+
+# Original images (about 1.2 GB, can be downloaded again)
+*_cache/
+
+# Model files and raw results
+*.npy
+*.pt
+*.pth
+*.safetensors
+*.exe
+depth/
+depth_py/
+*_previews/
+failed_models/
+unknown/
+palettes.csv
+
+# Old website drafts
+website_preview/index_v*.html
+website_preview/data_v*.js
+_versions/
+
+# Local settings, secrets and system files
+.claude/
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Upload copy
+upload/
+*.zip
