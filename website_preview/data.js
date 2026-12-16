@@ -6,8 +6,8 @@ window.PAINTINGS = [
   "year": "17th century",
   "title": "Iphigeneia in Aulis",
   "source": "Wikimedia Commons",
-  "painting": "img/img_b90ff96469/painting.jpg",
-  "thumb": "img/img_b90ff96469/thumb.jpg",
+  "painting": "img/img_b90ff96469/painting.jpg?v=4cfcde1b",
+  "thumb": "img/img_b90ff96469/thumb.jpg?v=d5ecc8cc",
   "w": 1400,
   "h": 1012,
   "palette": [
@@ -22,9 +22,9 @@ window.PAINTINGS = [
    "#fbfbfa",
    "#c9ccce"
   ],
-  "depth": "img/img_b90ff96469/depth.png",
-  "gaze": "img/img_b90ff96469/gaze.png",
-  "lineart": "img/img_b90ff96469/lineart.png"
+  "depth": "img/img_b90ff96469/depth.png?v=0bbee94c",
+  "gaze": "img/img_b90ff96469/gaze.png?v=eaa10155",
+  "lineart": "img/img_b90ff96469/lineart.png?v=80aee2e7"
  },
  {
   "id": "img_e4d7ab3cee",
@@ -32,8 +32,8 @@ window.PAINTINGS = [
   "year": "1639–1652",
   "title": "The Old Town Hall on the Dam in Amsterdam in Winter",
   "source": "Wikimedia Commons",
-  "painting": "img/img_e4d7ab3cee/painting.jpg",
-  "thumb": "img/img_e4d7ab3cee/thumb.jpg",
+  "painting": "img/img_e4d7ab3cee/painting.jpg?v=2b859021",
+  "thumb": "img/img_e4d7ab3cee/thumb.jpg?v=df28395e",
   "w": 1400,
   "h": 1077,
   "palette": [
@@ -48,9 +48,9 @@ window.PAINTINGS = [
    "#bfb89b",
    "#806a4b"
   ],
-  "depth": "img/img_e4d7ab3cee/depth.png",
-  "gaze": "img/img_e4d7ab3cee/gaze.png",
-  "lineart": "img/img_e4d7ab3cee/lineart.png"
+  "depth": "img/img_e4d7ab3cee/depth.png?v=b6b911b7",
+  "gaze": "img/img_e4d7ab3cee/gaze.png?v=40894b99",
+  "lineart": "img/img_e4d7ab3cee/lineart.png?v=623f4eee"
  },
  {
   "id": "img_a4e8d7faa6",
@@ -58,8 +58,8 @@ window.PAINTINGS = [
   "year": "1692",
   "title": "Portrait of Margaretha Rendorp, Wife of Jan van de Poll",
   "source": "Rijksmuseum",
-  "painting": "img/img_a4e8d7faa6/painting.jpg",
-  "thumb": "img/img_a4e8d7faa6/thumb.jpg",
+  "painting": "img/img_a4e8d7faa6/painting.jpg?v=81950e45",
+  "thumb": "img/img_a4e8d7faa6/thumb.jpg?v=c7918103",
   "w": 1141,
   "h": 1400,
   "palette": [
@@ -74,9 +74,9 @@ window.PAINTINGS = [
    "#081b2a",
    "#16435f"
   ],
-  "depth": "img/img_a4e8d7faa6/depth.png",
-  "gaze": "img/img_a4e8d7faa6/gaze.png",
-  "lineart": "img/img_a4e8d7faa6/lineart.png"
+  "depth": "img/img_a4e8d7faa6/depth.png?v=cdbddd24",
+  "gaze": "img/img_a4e8d7faa6/gaze.png?v=19713271",
+  "lineart": "img/img_a4e8d7faa6/lineart.png?v=0c9758b2"
  },
  {
   "id": "img_8b930a81d6",
@@ -84,8 +84,8 @@ window.PAINTINGS = [
   "year": "c. 1665–1675",
   "title": "A Couple Playing Cards, with a Serving Woman",
   "source": "The Met",
-  "painting": "img/img_8b930a81d6/painting.jpg",
-  "thumb": "img/img_8b930a81d6/thumb.jpg",
+  "painting": "img/img_8b930a81d6/painting.jpg?v=2496f0e9",
+  "thumb": "img/img_8b930a81d6/thumb.jpg?v=1273aa55",
   "w": 1184,
   "h": 1400,
   "palette": [
@@ -100,9 +100,9 @@ window.PAINTINGS = [
    "#ad8c15",
    "#d09024"
   ],
-  "depth": "img/img_8b930a81d6/depth.png",
-  "gaze": "img/img_8b930a81d6/gaze.png",
-  "lineart": "img/img_8b930a81d6/lineart.png"
+  "depth": "img/img_8b930a81d6/depth.png?v=a918757b",
+  "gaze": "img/img_8b930a81d6/gaze.png?v=f60eab02",
+  "lineart": "img/img_8b930a81d6/lineart.png?v=674c7e00"
  },
  {
   "id": "img_8a9e51e2cb",
@@ -110,8 +110,8 @@ window.PAINTINGS = [
   "year": "1646",
   "title": "Landscape with a Village in the Distance",
   "source": "The Met",
-  "painting": "img/img_8a9e51e2cb/painting.jpg",
-  "thumb": "img/img_8a9e51e2cb/thumb.jpg",
+  "painting": "img/img_8a9e51e2cb/painting.jpg?v=ebd56b92",
+  "thumb": "img/img_8a9e51e2cb/thumb.jpg?v=3e65d31d",
   "w": 1400,
   "h": 973,
   "palette": [
@@ -126,9 +126,9 @@ window.PAINTINGS = [
    "#000000",
    "#776f4c"
   ],
-  "depth": "img/img_8a9e51e2cb/depth.png",
-  "gaze": "img/img_8a9e51e2cb/gaze.png",
-  "lineart": "img/img_8a9e51e2cb/lineart.png"
+  "depth": "img/img_8a9e51e2cb/depth.png?v=b3604db2",
+  "gaze": "img/img_8a9e51e2cb/gaze.png?v=7441003c",
+  "lineart": "img/img_8a9e51e2cb/lineart.png?v=536d8f25"
  },
  {
   "id": "img_136ff45726",
@@ -136,8 +136,8 @@ window.PAINTINGS = [
   "year": "1644",
   "title": "View of Dordrecht from the Dordtse Kil",
   "source": "Wikimedia Commons",
-  "painting": "img/img_136ff45726/painting.jpg",
-  "thumb": "img/img_136ff45726/thumb.jpg",
+  "painting": "img/img_136ff45726/painting.jpg?v=b44539b1",
+  "thumb": "img/img_136ff45726/thumb.jpg?v=8df82da9",
   "w": 1400,
   "h": 941,
   "palette": [
@@ -152,9 +152,9 @@ window.PAINTINGS = [
    "#cca671",
    "#4b2c0e"
   ],
-  "depth": "img/img_136ff45726/depth.png",
-  "gaze": "img/img_136ff45726/gaze.png",
-  "lineart": "img/img_136ff45726/lineart.png"
+  "depth": "img/img_136ff45726/depth.png?v=ec75e596",
+  "gaze": "img/img_136ff45726/gaze.png?v=f75511d6",
+  "lineart": "img/img_136ff45726/lineart.png?v=894aee62"
  },
  {
   "id": "img_f9f006d792",
@@ -162,8 +162,8 @@ window.PAINTINGS = [
   "year": "1652",
   "title": "Landscape with Herdsmen",
   "source": "Rijksmuseum",
-  "painting": "img/img_f9f006d792/painting.jpg",
-  "thumb": "img/img_f9f006d792/thumb.jpg",
+  "painting": "img/img_f9f006d792/painting.jpg?v=72f4dbc5",
+  "thumb": "img/img_f9f006d792/thumb.jpg?v=24e6714a",
   "w": 1400,
   "h": 1081,
   "palette": [
@@ -178,9 +178,9 @@ window.PAINTINGS = [
    "#66664a",
    "#a58c5f"
   ],
-  "depth": "img/img_f9f006d792/depth.png",
-  "gaze": "img/img_f9f006d792/gaze.png",
-  "lineart": "img/img_f9f006d792/lineart.png"
+  "depth": "img/img_f9f006d792/depth.png?v=ffb4c4a3",
+  "gaze": "img/img_f9f006d792/gaze.png?v=37b4b9c0",
+  "lineart": "img/img_f9f006d792/lineart.png?v=e65e21f3"
  },
  {
   "id": "img_581cfce166",
@@ -188,8 +188,8 @@ window.PAINTINGS = [
   "year": "1677",
   "title": "Allegory of Death",
   "source": "Wikimedia Commons",
-  "painting": "img/img_581cfce166/painting.jpg",
-  "thumb": "img/img_581cfce166/thumb.jpg",
+  "painting": "img/img_581cfce166/painting.jpg?v=66fa1342",
+  "thumb": "img/img_581cfce166/thumb.jpg?v=ef70fb6c",
   "w": 832,
   "h": 1024,
   "palette": [
@@ -204,9 +204,9 @@ window.PAINTINGS = [
    "#645d52",
    "#898378"
   ],
-  "depth": "img/img_581cfce166/depth.png",
-  "gaze": "img/img_581cfce166/gaze.png",
-  "lineart": "img/img_581cfce166/lineart.png"
+  "depth": "img/img_581cfce166/depth.png?v=7abe4960",
+  "gaze": "img/img_581cfce166/gaze.png?v=6bc6987e",
+  "lineart": "img/img_581cfce166/lineart.png?v=b82af5b7"
  },
  {
   "id": "img_3abb274757",
@@ -214,8 +214,8 @@ window.PAINTINGS = [
   "year": "1698",
   "title": "Shells on a Stone Plinth",
   "source": "Rijksmuseum",
-  "painting": "img/img_3abb274757/painting.jpg",
-  "thumb": "img/img_3abb274757/thumb.jpg",
+  "painting": "img/img_3abb274757/painting.jpg?v=ebf88b9e",
+  "thumb": "img/img_3abb274757/thumb.jpg?v=9968e231",
   "w": 1089,
   "h": 1400,
   "palette": [
@@ -230,9 +230,9 @@ window.PAINTINGS = [
    "#88663d",
    "#aa9f83"
   ],
-  "depth": "img/img_3abb274757/depth.png",
-  "gaze": "img/img_3abb274757/gaze.png",
-  "lineart": "img/img_3abb274757/lineart.png"
+  "depth": "img/img_3abb274757/depth.png?v=3ede9732",
+  "gaze": "img/img_3abb274757/gaze.png?v=5d88bf98",
+  "lineart": "img/img_3abb274757/lineart.png?v=8cb2f44f"
  },
  {
   "id": "img_809465b3b1",
@@ -240,8 +240,8 @@ window.PAINTINGS = [
   "year": "1647",
   "title": "The City Wall of Haarlem in the Winter",
   "source": "Rijksmuseum",
-  "painting": "img/img_809465b3b1/painting.jpg",
-  "thumb": "img/img_809465b3b1/thumb.jpg",
+  "painting": "img/img_809465b3b1/painting.jpg?v=50833f3e",
+  "thumb": "img/img_809465b3b1/thumb.jpg?v=b9a4e2d1",
   "w": 1400,
   "h": 1098,
   "palette": [
@@ -256,9 +256,9 @@ window.PAINTINGS = [
    "#765b37",
    "#a09981"
   ],
-  "depth": "img/img_809465b3b1/depth.png",
-  "gaze": "img/img_809465b3b1/gaze.png",
-  "lineart": "img/img_809465b3b1/lineart.png"
+  "depth": "img/img_809465b3b1/depth.png?v=c03e4b9e",
+  "gaze": "img/img_809465b3b1/gaze.png?v=a6f7dfba",
+  "lineart": "img/img_809465b3b1/lineart.png?v=62eaf4c8"
  },
  {
   "id": "img_8088e5e9d2",
@@ -266,8 +266,8 @@ window.PAINTINGS = [
   "year": "1671",
   "title": "Portrait of Jan van Amstel and his Wife Anna Boxhoorn",
   "source": "Wikimedia Commons",
-  "painting": "img/img_8088e5e9d2/painting.jpg",
-  "thumb": "img/img_8088e5e9d2/thumb.jpg",
+  "painting": "img/img_8088e5e9d2/painting.jpg?v=e5e46128",
+  "thumb": "img/img_8088e5e9d2/thumb.jpg?v=9033fe92",
   "w": 1400,
   "h": 1090,
   "palette": [
@@ -282,9 +282,9 @@ window.PAINTINGS = [
    "#caa17b",
    "#763c20"
   ],
-  "depth": "img/img_8088e5e9d2/depth.png",
-  "gaze": "img/img_8088e5e9d2/gaze.png",
-  "lineart": "img/img_8088e5e9d2/lineart.png"
+  "depth": "img/img_8088e5e9d2/depth.png?v=85d598b6",
+  "gaze": "img/img_8088e5e9d2/gaze.png?v=36b6811b",
+  "lineart": "img/img_8088e5e9d2/lineart.png?v=f468ad45"
  },
  {
   "id": "img_27be860541",
@@ -292,8 +292,8 @@ window.PAINTINGS = [
   "year": "1654",
   "title": "Sumptuous Still Life",
   "source": "Wikimedia Commons",
-  "painting": "img/img_27be860541/painting.jpg",
-  "thumb": "img/img_27be860541/thumb.jpg",
+  "painting": "img/img_27be860541/painting.jpg?v=66644757",
+  "thumb": "img/img_27be860541/thumb.jpg?v=a23c061e",
   "w": 1161,
   "h": 1400,
   "palette": [
@@ -308,9 +308,9 @@ window.PAINTINGS = [
    "#7c4f3a",
    "#bab79d"
   ],
-  "depth": "img/img_27be860541/depth.png",
-  "gaze": "img/img_27be860541/gaze.png",
-  "lineart": "img/img_27be860541/lineart.png"
+  "depth": "img/img_27be860541/depth.png?v=3d6f7aaa",
+  "gaze": "img/img_27be860541/gaze.png?v=2cba04cf",
+  "lineart": "img/img_27be860541/lineart.png?v=c6b294b1"
  },
  {
   "id": "img_827a58e0a0",
@@ -318,8 +318,8 @@ window.PAINTINGS = [
   "year": "c. 1665",
   "title": "Lady Seated Holding a Wineglass",
   "source": "Wikimedia Commons",
-  "painting": "img/img_827a58e0a0/painting.jpg",
-  "thumb": "img/img_827a58e0a0/thumb.jpg",
+  "painting": "img/img_827a58e0a0/painting.jpg?v=086e7b1c",
+  "thumb": "img/img_827a58e0a0/thumb.jpg?v=5afa1053",
   "w": 1242,
   "h": 1400,
   "palette": [
@@ -334,9 +334,9 @@ window.PAINTINGS = [
    "#d0c9bb",
    "#5f4627"
   ],
-  "depth": "img/img_827a58e0a0/depth.png",
-  "gaze": "img/img_827a58e0a0/gaze.png",
-  "lineart": "img/img_827a58e0a0/lineart.png"
+  "depth": "img/img_827a58e0a0/depth.png?v=ba1201bb",
+  "gaze": "img/img_827a58e0a0/gaze.png?v=7aef3284",
+  "lineart": "img/img_827a58e0a0/lineart.png?v=a517238a"
  },
  {
   "id": "img_f8045f8452",
@@ -344,8 +344,8 @@ window.PAINTINGS = [
   "year": "late 1650s or early 1660s",
   "title": "Portrait of a Seated Man",
   "source": "The Met",
-  "painting": "img/img_f8045f8452/painting.jpg",
-  "thumb": "img/img_f8045f8452/thumb.jpg",
+  "painting": "img/img_f8045f8452/painting.jpg?v=8be312e0",
+  "thumb": "img/img_f8045f8452/thumb.jpg?v=7a58274d",
   "w": 1169,
   "h": 1400,
   "palette": [
@@ -360,9 +360,9 @@ window.PAINTINGS = [
    "#a88466",
    "#94928a"
   ],
-  "depth": "img/img_f8045f8452/depth.png",
-  "gaze": "img/img_f8045f8452/gaze.png",
-  "lineart": "img/img_f8045f8452/lineart.png"
+  "depth": "img/img_f8045f8452/depth.png?v=8a66e9b7",
+  "gaze": "img/img_f8045f8452/gaze.png?v=89b8b61a",
+  "lineart": "img/img_f8045f8452/lineart.png?v=ec7820fc"
  },
  {
   "id": "img_e903f812f5",
@@ -370,8 +370,8 @@ window.PAINTINGS = [
   "year": "c. 1656–1657",
   "title": "A Maid Asleep",
   "source": "The Met",
-  "painting": "img/img_e903f812f5/painting.jpg",
-  "thumb": "img/img_e903f812f5/thumb.jpg",
+  "painting": "img/img_e903f812f5/painting.jpg?v=ec4ec364",
+  "thumb": "img/img_e903f812f5/thumb.jpg?v=7db8f3ba",
   "w": 1220,
   "h": 1400,
   "palette": [
@@ -386,9 +386,9 @@ window.PAINTINGS = [
    "#b8916c",
    "#9a613e"
   ],
-  "depth": "img/img_e903f812f5/depth.png",
-  "gaze": "img/img_e903f812f5/gaze.png",
-  "lineart": "img/img_e903f812f5/lineart.png"
+  "depth": "img/img_e903f812f5/depth.png?v=e76cab2f",
+  "gaze": "img/img_e903f812f5/gaze.png?v=43a8c3af",
+  "lineart": "img/img_e903f812f5/lineart.png?v=c4df7cf2"
  },
  {
   "id": "img_673b99f484",
@@ -396,8 +396,8 @@ window.PAINTINGS = [
   "year": "1649",
   "title": "View of an Imaginary Town across a River, with the Tower of Saint Pol in Vianen",
   "source": "Rijksmuseum",
-  "painting": "img/img_673b99f484/painting.jpg",
-  "thumb": "img/img_673b99f484/thumb.jpg",
+  "painting": "img/img_673b99f484/painting.jpg?v=e286e295",
+  "thumb": "img/img_673b99f484/thumb.jpg?v=9db429fd",
   "w": 1400,
   "h": 962,
   "palette": [
@@ -412,9 +412,9 @@ window.PAINTINGS = [
    "#1e1611",
    "#2e3132"
   ],
-  "depth": "img/img_673b99f484/depth.png",
-  "gaze": "img/img_673b99f484/gaze.png",
-  "lineart": "img/img_673b99f484/lineart.png"
+  "depth": "img/img_673b99f484/depth.png?v=70c403d9",
+  "gaze": "img/img_673b99f484/gaze.png?v=0877d2d8",
+  "lineart": "img/img_673b99f484/lineart.png?v=2cb42b4b"
  },
  {
   "id": "img_f811e47616",
@@ -422,8 +422,8 @@ window.PAINTINGS = [
   "year": "1663",
   "title": "Mountainous Landscape with Cows",
   "source": "Rijksmuseum",
-  "painting": "img/img_f811e47616/painting.jpg",
-  "thumb": "img/img_f811e47616/thumb.jpg",
+  "painting": "img/img_f811e47616/painting.jpg?v=ffec5aba",
+  "thumb": "img/img_f811e47616/thumb.jpg?v=72bd418b",
   "w": 1400,
   "h": 1166,
   "palette": [
@@ -438,9 +438,9 @@ window.PAINTINGS = [
    "#927739",
    "#ba7327"
   ],
-  "depth": "img/img_f811e47616/depth.png",
-  "gaze": "img/img_f811e47616/gaze.png",
-  "lineart": "img/img_f811e47616/lineart.png"
+  "depth": "img/img_f811e47616/depth.png?v=7ae3a522",
+  "gaze": "img/img_f811e47616/gaze.png?v=c76cec42",
+  "lineart": "img/img_f811e47616/lineart.png?v=b2ac613b"
  },
  {
   "id": "img_aa914bc904",
@@ -448,8 +448,8 @@ window.PAINTINGS = [
   "year": "1655–1697",
   "title": "Elector Frederick III Hunting at the Havel",
   "source": "Wikimedia Commons",
-  "painting": "img/img_aa914bc904/painting.jpg",
-  "thumb": "img/img_aa914bc904/thumb.jpg",
+  "painting": "img/img_aa914bc904/painting.jpg?v=ceda881f",
+  "thumb": "img/img_aa914bc904/thumb.jpg?v=a605c409",
   "w": 1400,
   "h": 969,
   "palette": [
@@ -464,9 +464,9 @@ window.PAINTINGS = [
    "#9e9892",
    "#344054"
   ],
-  "depth": "img/img_aa914bc904/depth.png",
-  "gaze": "img/img_aa914bc904/gaze.png",
-  "lineart": "img/img_aa914bc904/lineart.png"
+  "depth": "img/img_aa914bc904/depth.png?v=5d964e88",
+  "gaze": "img/img_aa914bc904/gaze.png?v=319fe1f4",
+  "lineart": "img/img_aa914bc904/lineart.png?v=31d7f39f"
  },
  {
   "id": "img_4b3ef5c802",
@@ -474,8 +474,8 @@ window.PAINTINGS = [
   "year": "1612",
   "title": "The Painter in his Studio Painting the Portrait of a Married Couple",
   "source": "Rijksmuseum",
-  "painting": "img/img_4b3ef5c802/painting.jpg",
-  "thumb": "img/img_4b3ef5c802/thumb.jpg",
+  "painting": "img/img_4b3ef5c802/painting.jpg?v=55368505",
+  "thumb": "img/img_4b3ef5c802/thumb.jpg?v=2b7d550f",
   "w": 1400,
   "h": 1093,
   "palette": [
@@ -490,9 +490,9 @@ window.PAINTINGS = [
    "#a5773c",
    "#7c7250"
   ],
-  "depth": "img/img_4b3ef5c802/depth.png",
-  "gaze": "img/img_4b3ef5c802/gaze.png",
-  "lineart": "img/img_4b3ef5c802/lineart.png"
+  "depth": "img/img_4b3ef5c802/depth.png?v=a09e539a",
+  "gaze": "img/img_4b3ef5c802/gaze.png?v=7924a098",
+  "lineart": "img/img_4b3ef5c802/lineart.png?v=5ec74afb"
  },
  {
   "id": "img_eb5fb21eb9",
@@ -500,8 +500,8 @@ window.PAINTINGS = [
   "year": "c. 1650",
   "title": "Landscape with the Flight into Egypt",
   "source": "The Met",
-  "painting": "img/img_eb5fb21eb9/painting.jpg",
-  "thumb": "img/img_eb5fb21eb9/thumb.jpg",
+  "painting": "img/img_eb5fb21eb9/painting.jpg?v=0d7d87ff",
+  "thumb": "img/img_eb5fb21eb9/thumb.jpg?v=1942da85",
   "w": 1400,
   "h": 1103,
   "palette": [
@@ -516,9 +516,9 @@ window.PAINTINGS = [
    "#8a7750",
    "#000000"
   ],
-  "depth": "img/img_eb5fb21eb9/depth.png",
-  "gaze": "img/img_eb5fb21eb9/gaze.png",
-  "lineart": "img/img_eb5fb21eb9/lineart.png"
+  "depth": "img/img_eb5fb21eb9/depth.png?v=9bff94a2",
+  "gaze": "img/img_eb5fb21eb9/gaze.png?v=39ec3e14",
+  "lineart": "img/img_eb5fb21eb9/lineart.png?v=4e29996b"
  },
  {
   "id": "img_7a314d8ff2",
@@ -526,8 +526,8 @@ window.PAINTINGS = [
   "year": "1615",
   "title": "Portrait of Maria van Utrecht",
   "source": "Rijksmuseum",
-  "painting": "img/img_7a314d8ff2/painting.jpg",
-  "thumb": "img/img_7a314d8ff2/thumb.jpg",
+  "painting": "img/img_7a314d8ff2/painting.jpg?v=092cf6b8",
+  "thumb": "img/img_7a314d8ff2/thumb.jpg?v=9e14a95a",
   "w": 1035,
   "h": 1400,
   "palette": [
@@ -542,9 +542,9 @@ window.PAINTINGS = [
    "#676249",
    "#774d26"
   ],
-  "depth": "img/img_7a314d8ff2/depth.png",
-  "gaze": "img/img_7a314d8ff2/gaze.png",
-  "lineart": "img/img_7a314d8ff2/lineart.png"
+  "depth": "img/img_7a314d8ff2/depth.png?v=e9a16164",
+  "gaze": "img/img_7a314d8ff2/gaze.png?v=ef9b585c",
+  "lineart": "img/img_7a314d8ff2/lineart.png?v=8f5fa2e7"
  },
  {
   "id": "img_e60a8abdff",
@@ -552,8 +552,8 @@ window.PAINTINGS = [
   "year": "1635–1660",
   "title": "A Young Woman as a Shepherdess",
   "source": "The Met",
-  "painting": "img/img_e60a8abdff/painting.jpg",
-  "thumb": "img/img_e60a8abdff/thumb.jpg",
+  "painting": "img/img_e60a8abdff/painting.jpg?v=762654f5",
+  "thumb": "img/img_e60a8abdff/thumb.jpg?v=81a80f38",
   "w": 1066,
   "h": 1400,
   "palette": [
@@ -568,9 +568,9 @@ window.PAINTINGS = [
    "#a7977b",
    "#d8b78d"
   ],
-  "depth": "img/img_e60a8abdff/depth.png",
-  "gaze": "img/img_e60a8abdff/gaze.png",
-  "lineart": "img/img_e60a8abdff/lineart.png"
+  "depth": "img/img_e60a8abdff/depth.png?v=f2a456ec",
+  "gaze": "img/img_e60a8abdff/gaze.png?v=db15c526",
+  "lineart": "img/img_e60a8abdff/lineart.png?v=be35f5d3"
  },
  {
   "id": "img_66960e87ec",
@@ -578,8 +578,8 @@ window.PAINTINGS = [
   "year": "1633",
   "title": "Portrait of a Man",
   "source": "Rijksmuseum",
-  "painting": "img/img_66960e87ec/painting.jpg",
-  "thumb": "img/img_66960e87ec/thumb.jpg",
+  "painting": "img/img_66960e87ec/painting.jpg?v=69486194",
+  "thumb": "img/img_66960e87ec/thumb.jpg?v=1b702968",
   "w": 1058,
   "h": 1400,
   "palette": [
@@ -594,9 +594,9 @@ window.PAINTINGS = [
    "#827557",
    "#4b4b3b"
   ],
-  "depth": "img/img_66960e87ec/depth.png",
-  "gaze": "img/img_66960e87ec/gaze.png",
-  "lineart": "img/img_66960e87ec/lineart.png"
+  "depth": "img/img_66960e87ec/depth.png?v=1da50c90",
+  "gaze": "img/img_66960e87ec/gaze.png?v=9fac28c7",
+  "lineart": "img/img_66960e87ec/lineart.png?v=d522afdb"
  },
  {
   "id": "img_1743fe0c9c",
@@ -604,8 +604,8 @@ window.PAINTINGS = [
   "year": "1630",
   "title": "Still Life with a Silver Tazza",
   "source": "Rijksmuseum",
-  "painting": "img/img_1743fe0c9c/painting.jpg",
-  "thumb": "img/img_1743fe0c9c/thumb.jpg",
+  "painting": "img/img_1743fe0c9c/painting.jpg?v=1c3861b5",
+  "thumb": "img/img_1743fe0c9c/thumb.jpg?v=822b67b3",
   "w": 1400,
   "h": 999,
   "palette": [
@@ -620,9 +620,9 @@ window.PAINTINGS = [
    "#4d3216",
    "#6f471b"
   ],
-  "depth": "img/img_1743fe0c9c/depth.png",
-  "gaze": "img/img_1743fe0c9c/gaze.png",
-  "lineart": "img/img_1743fe0c9c/lineart.png"
+  "depth": "img/img_1743fe0c9c/depth.png?v=80ce5ef2",
+  "gaze": "img/img_1743fe0c9c/gaze.png?v=99283b50",
+  "lineart": "img/img_1743fe0c9c/lineart.png?v=b2b08d08"
  },
  {
   "id": "img_a7b5684932",
@@ -630,8 +630,8 @@ window.PAINTINGS = [
   "year": "1622",
   "title": "The Cattle Ferry",
   "source": "Rijksmuseum",
-  "painting": "img/img_a7b5684932/painting.jpg",
-  "thumb": "img/img_a7b5684932/thumb.jpg",
+  "painting": "img/img_a7b5684932/painting.jpg?v=d256a36b",
+  "thumb": "img/img_a7b5684932/thumb.jpg?v=714ef111",
   "w": 1400,
   "h": 946,
   "palette": [
@@ -646,9 +646,9 @@ window.PAINTINGS = [
    "#412716",
    "#6e5f39"
   ],
-  "depth": "img/img_a7b5684932/depth.png",
-  "gaze": "img/img_a7b5684932/gaze.png",
-  "lineart": "img/img_a7b5684932/lineart.png"
+  "depth": "img/img_a7b5684932/depth.png?v=f3463b1b",
+  "gaze": "img/img_a7b5684932/gaze.png?v=c02dbecb",
+  "lineart": "img/img_a7b5684932/lineart.png?v=dd3d0f56"
  },
  {
   "id": "img_1b16a44652",
@@ -656,8 +656,8 @@ window.PAINTINGS = [
   "year": "1658",
   "title": "Trompe-l'Oeil Still Life with a Flower Garland and a Curtain",
   "source": "Art Institute of Chicago",
-  "painting": "img/img_1b16a44652/painting.jpg",
-  "thumb": "img/img_1b16a44652/thumb.jpg",
+  "painting": "img/img_1b16a44652/painting.jpg?v=9773eeeb",
+  "thumb": "img/img_1b16a44652/thumb.jpg?v=f3912f09",
   "w": 1400,
   "h": 1009,
   "palette": [
@@ -672,9 +672,9 @@ window.PAINTINGS = [
    "#7f3720",
    "#57261f"
   ],
-  "depth": "img/img_1b16a44652/depth.png",
-  "gaze": "img/img_1b16a44652/gaze.png",
-  "lineart": "img/img_1b16a44652/lineart.png"
+  "depth": "img/img_1b16a44652/depth.png?v=396b5819",
+  "gaze": "img/img_1b16a44652/gaze.png?v=81611d47",
+  "lineart": "img/img_1b16a44652/lineart.png?v=35216dcb"
  },
  {
   "id": "img_ee8702d9cb",
@@ -682,8 +682,8 @@ window.PAINTINGS = [
   "year": "1654",
   "title": "Portrait of a Clergyman",
   "source": "Wikimedia Commons",
-  "painting": "img/img_ee8702d9cb/painting.jpg",
-  "thumb": "img/img_ee8702d9cb/thumb.jpg",
+  "painting": "img/img_ee8702d9cb/painting.jpg?v=c652ec57",
+  "thumb": "img/img_ee8702d9cb/thumb.jpg?v=bdf3db0b",
   "w": 947,
   "h": 1167,
   "palette": [
@@ -698,9 +698,9 @@ window.PAINTINGS = [
    "#d3bc9a",
    "#7f5b36"
   ],
-  "depth": "img/img_ee8702d9cb/depth.png",
-  "gaze": "img/img_ee8702d9cb/gaze.png",
-  "lineart": "img/img_ee8702d9cb/lineart.png"
+  "depth": "img/img_ee8702d9cb/depth.png?v=f5a62dbd",
+  "gaze": "img/img_ee8702d9cb/gaze.png?v=fae59e42",
+  "lineart": "img/img_ee8702d9cb/lineart.png?v=dc824d01"
  },
  {
   "id": "img_1d99f35b18",
@@ -708,8 +708,8 @@ window.PAINTINGS = [
   "year": "1614",
   "title": "Emblematic Still Life with Flagon, Glass, Jug and Bridle",
   "source": "Rijksmuseum",
-  "painting": "img/img_1d99f35b18/painting.jpg",
-  "thumb": "img/img_1d99f35b18/thumb.jpg",
+  "painting": "img/img_1d99f35b18/painting.jpg?v=d35917d3",
+  "thumb": "img/img_1d99f35b18/thumb.jpg?v=eb0e0502",
   "w": 1370,
   "h": 1400,
   "palette": [
@@ -724,9 +724,9 @@ window.PAINTINGS = [
    "#78431b",
    "#837769"
   ],
-  "depth": "img/img_1d99f35b18/depth.png",
-  "gaze": "img/img_1d99f35b18/gaze.png",
-  "lineart": "img/img_1d99f35b18/lineart.png"
+  "depth": "img/img_1d99f35b18/depth.png?v=68760108",
+  "gaze": "img/img_1d99f35b18/gaze.png?v=b5094e6e",
+  "lineart": "img/img_1d99f35b18/lineart.png?v=3439243d"
  },
  {
   "id": "img_b727edcd68",
@@ -734,8 +734,8 @@ window.PAINTINGS = [
   "year": "1632",
   "title": "Portrait of Maria Cornelisdr van Esch",
   "source": "Rijksmuseum",
-  "painting": "img/img_b727edcd68/painting.jpg",
-  "thumb": "img/img_b727edcd68/thumb.jpg",
+  "painting": "img/img_b727edcd68/painting.jpg?v=97afa2ef",
+  "thumb": "img/img_b727edcd68/thumb.jpg?v=44b51fe8",
   "w": 1141,
   "h": 1400,
   "palette": [
@@ -750,9 +750,9 @@ window.PAINTINGS = [
    "#b7afa0",
    "#797572"
   ],
-  "depth": "img/img_b727edcd68/depth.png",
-  "gaze": "img/img_b727edcd68/gaze.png",
-  "lineart": "img/img_b727edcd68/lineart.png"
+  "depth": "img/img_b727edcd68/depth.png?v=8f2a75fc",
+  "gaze": "img/img_b727edcd68/gaze.png?v=649aa81a",
+  "lineart": "img/img_b727edcd68/lineart.png?v=490ffc95"
  },
  {
   "id": "img_9ae65d11fa",
@@ -760,8 +760,8 @@ window.PAINTINGS = [
   "year": "1630s",
   "title": "Actors' Changing Room",
   "source": "Wikimedia Commons",
-  "painting": "img/img_9ae65d11fa/painting.jpg",
-  "thumb": "img/img_9ae65d11fa/thumb.jpg",
+  "painting": "img/img_9ae65d11fa/painting.jpg?v=d46846dc",
+  "thumb": "img/img_9ae65d11fa/thumb.jpg?v=116cdd55",
   "w": 1400,
   "h": 897,
   "palette": [
@@ -776,9 +776,9 @@ window.PAINTINGS = [
    "#97503a",
    "#d7cac0"
   ],
-  "depth": "img/img_9ae65d11fa/depth.png",
-  "gaze": "img/img_9ae65d11fa/gaze.png",
-  "lineart": "img/img_9ae65d11fa/lineart.png"
+  "depth": "img/img_9ae65d11fa/depth.png?v=a208655e",
+  "gaze": "img/img_9ae65d11fa/gaze.png?v=6e7e0af5",
+  "lineart": "img/img_9ae65d11fa/lineart.png?v=932c9ffd"
  },
  {
   "id": "img_73e39058b7",
@@ -786,8 +786,8 @@ window.PAINTINGS = [
   "year": "1659",
   "title": "A Musical Party",
   "source": "The Met",
-  "painting": "img/img_73e39058b7/painting.jpg",
-  "thumb": "img/img_73e39058b7/thumb.jpg",
+  "painting": "img/img_73e39058b7/painting.jpg?v=b9352ca1",
+  "thumb": "img/img_73e39058b7/thumb.jpg?v=8bfa3081",
   "w": 1237,
   "h": 1400,
   "palette": [
@@ -802,9 +802,9 @@ window.PAINTINGS = [
    "#88552e",
    "#978874"
   ],
-  "depth": "img/img_73e39058b7/depth.png",
-  "gaze": "img/img_73e39058b7/gaze.png",
-  "lineart": "img/img_73e39058b7/lineart.png"
+  "depth": "img/img_73e39058b7/depth.png?v=cdae0ccb",
+  "gaze": "img/img_73e39058b7/gaze.png?v=2c44f626",
+  "lineart": "img/img_73e39058b7/lineart.png?v=40682aa2"
  },
  {
   "id": "img_5bc5b5898a",
@@ -812,8 +812,8 @@ window.PAINTINGS = [
   "year": "1673",
   "title": "Still Life with Fruit",
   "source": "Rijksmuseum",
-  "painting": "img/img_5bc5b5898a/painting.jpg",
-  "thumb": "img/img_5bc5b5898a/thumb.jpg",
+  "painting": "img/img_5bc5b5898a/painting.jpg?v=3c6597ca",
+  "thumb": "img/img_5bc5b5898a/thumb.jpg?v=1e3e085d",
   "w": 1224,
   "h": 1400,
   "palette": [
@@ -828,9 +828,9 @@ window.PAINTINGS = [
    "#ad9581",
    "#995639"
   ],
-  "depth": "img/img_5bc5b5898a/depth.png",
-  "gaze": "img/img_5bc5b5898a/gaze.png",
-  "lineart": "img/img_5bc5b5898a/lineart.png"
+  "depth": "img/img_5bc5b5898a/depth.png?v=82e8178d",
+  "gaze": "img/img_5bc5b5898a/gaze.png?v=b097ebdc",
+  "lineart": "img/img_5bc5b5898a/lineart.png?v=a6c3f19c"
  },
  {
   "id": "img_0af092877e",
@@ -838,8 +838,8 @@ window.PAINTINGS = [
   "year": "1658–1659",
   "title": "The Sick Girl",
   "source": "Wikimedia Commons",
-  "painting": "img/img_0af092877e/painting.jpg",
-  "thumb": "img/img_0af092877e/thumb.jpg",
+  "painting": "img/img_0af092877e/painting.jpg?v=b54fe391",
+  "thumb": "img/img_0af092877e/thumb.jpg?v=3b7408a2",
   "w": 914,
   "h": 1000,
   "palette": [
@@ -854,9 +854,9 @@ window.PAINTINGS = [
    "#6b5f57",
    "#94684d"
   ],
-  "depth": "img/img_0af092877e/depth.png",
-  "gaze": "img/img_0af092877e/gaze.png",
-  "lineart": "img/img_0af092877e/lineart.png"
+  "depth": "img/img_0af092877e/depth.png?v=a361cfdb",
+  "gaze": "img/img_0af092877e/gaze.png?v=e105fb16",
+  "lineart": "img/img_0af092877e/lineart.png?v=eb056810"
  },
  {
   "id": "img_0aab34f6c4",
@@ -864,8 +864,8 @@ window.PAINTINGS = [
   "year": "1697",
   "title": "Still Life with Asparagus",
   "source": "Rijksmuseum",
-  "painting": "img/img_0aab34f6c4/painting.jpg",
-  "thumb": "img/img_0aab34f6c4/thumb.jpg",
+  "painting": "img/img_0aab34f6c4/painting.jpg?v=a0c8db2a",
+  "thumb": "img/img_0aab34f6c4/thumb.jpg?v=3ce3238c",
   "w": 1125,
   "h": 1400,
   "palette": [
@@ -880,9 +880,9 @@ window.PAINTINGS = [
    "#786048",
    "#474449"
   ],
-  "depth": "img/img_0aab34f6c4/depth.png",
-  "gaze": "img/img_0aab34f6c4/gaze.png",
-  "lineart": "img/img_0aab34f6c4/lineart.png"
+  "depth": "img/img_0aab34f6c4/depth.png?v=ebe7668c",
+  "gaze": "img/img_0aab34f6c4/gaze.png?v=6891e5d5",
+  "lineart": "img/img_0aab34f6c4/lineart.png?v=5896fd12"
  },
  {
   "id": "img_9546de34bd",
@@ -890,8 +890,8 @@ window.PAINTINGS = [
   "year": "1660",
   "title": "German River Landscape with a Town",
   "source": "Wikimedia Commons",
-  "painting": "img/img_9546de34bd/painting.jpg",
-  "thumb": "img/img_9546de34bd/thumb.jpg",
+  "painting": "img/img_9546de34bd/painting.jpg?v=9b153038",
+  "thumb": "img/img_9546de34bd/thumb.jpg?v=5a1d024f",
   "w": 1400,
   "h": 1042,
   "palette": [
@@ -906,9 +906,9 @@ window.PAINTINGS = [
    "#6e6553",
    "#887041"
   ],
-  "depth": "img/img_9546de34bd/depth.png",
-  "gaze": "img/img_9546de34bd/gaze.png",
-  "lineart": "img/img_9546de34bd/lineart.png"
+  "depth": "img/img_9546de34bd/depth.png?v=92026e27",
+  "gaze": "img/img_9546de34bd/gaze.png?v=6ce8ca6a",
+  "lineart": "img/img_9546de34bd/lineart.png?v=fe0ec916"
  },
  {
   "id": "img_8d054f665c",
@@ -916,8 +916,8 @@ window.PAINTINGS = [
   "year": "1631",
   "title": "Portrait of a Boy with a Kolf Club",
   "source": "Rijksmuseum",
-  "painting": "img/img_8d054f665c/painting.jpg",
-  "thumb": "img/img_8d054f665c/thumb.jpg",
+  "painting": "img/img_8d054f665c/painting.jpg?v=5f2d3a5c",
+  "thumb": "img/img_8d054f665c/thumb.jpg?v=e286e954",
   "w": 1040,
   "h": 1400,
   "palette": [
@@ -932,9 +932,9 @@ window.PAINTINGS = [
    "#9f7d35",
    "#e1c47a"
   ],
-  "depth": "img/img_8d054f665c/depth.png",
-  "gaze": "img/img_8d054f665c/gaze.png",
-  "lineart": "img/img_8d054f665c/lineart.png"
+  "depth": "img/img_8d054f665c/depth.png?v=035206ce",
+  "gaze": "img/img_8d054f665c/gaze.png?v=10d01cba",
+  "lineart": "img/img_8d054f665c/lineart.png?v=203e2707"
  },
  {
   "id": "img_063462bc9b",
@@ -942,8 +942,8 @@ window.PAINTINGS = [
   "year": "1629",
   "title": "A View in the Dunes",
   "source": "Rijksmuseum",
-  "painting": "img/img_063462bc9b/painting.jpg",
-  "thumb": "img/img_063462bc9b/thumb.jpg",
+  "painting": "img/img_063462bc9b/painting.jpg?v=0b6c2288",
+  "thumb": "img/img_063462bc9b/thumb.jpg?v=3dc6e879",
   "w": 1400,
   "h": 1081,
   "palette": [
@@ -958,9 +958,9 @@ window.PAINTINGS = [
    "#452a14",
    "#7a6740"
   ],
-  "depth": "img/img_063462bc9b/depth.png",
-  "gaze": "img/img_063462bc9b/gaze.png",
-  "lineart": "img/img_063462bc9b/lineart.png"
+  "depth": "img/img_063462bc9b/depth.png?v=f6d7b7cc",
+  "gaze": "img/img_063462bc9b/gaze.png?v=37c38355",
+  "lineart": "img/img_063462bc9b/lineart.png?v=29b6005e"
  },
  {
   "id": "img_3a3101ac2d",
@@ -968,8 +968,8 @@ window.PAINTINGS = [
   "year": "1694",
   "title": "A Couple Making Love in a Park Spied on by Children",
   "source": "Rijksmuseum",
-  "painting": "img/img_3a3101ac2d/painting.jpg",
-  "thumb": "img/img_3a3101ac2d/thumb.jpg",
+  "painting": "img/img_3a3101ac2d/painting.jpg?v=ba8b5e4a",
+  "thumb": "img/img_3a3101ac2d/thumb.jpg?v=ebca8fd4",
   "w": 1124,
   "h": 1400,
   "palette": [
@@ -984,9 +984,9 @@ window.PAINTINGS = [
    "#b3843a",
    "#d8b576"
   ],
-  "depth": "img/img_3a3101ac2d/depth.png",
-  "gaze": "img/img_3a3101ac2d/gaze.png",
-  "lineart": "img/img_3a3101ac2d/lineart.png"
+  "depth": "img/img_3a3101ac2d/depth.png?v=243d7e5a",
+  "gaze": "img/img_3a3101ac2d/gaze.png?v=b4a77146",
+  "lineart": "img/img_3a3101ac2d/lineart.png?v=be318217"
  },
  {
   "id": "img_749fa2335a",
@@ -994,8 +994,8 @@ window.PAINTINGS = [
   "year": "1653 or 1655",
   "title": "Portrait of a Man (Self-Portrait?)",
   "source": "The Met",
-  "painting": "img/img_749fa2335a/painting.jpg",
-  "thumb": "img/img_749fa2335a/thumb.jpg",
+  "painting": "img/img_749fa2335a/painting.jpg?v=32688304",
+  "thumb": "img/img_749fa2335a/thumb.jpg?v=370af61e",
   "w": 1170,
   "h": 1400,
   "palette": [
@@ -1010,9 +1010,9 @@ window.PAINTINGS = [
    "#85806d",
    "#bfb095"
   ],
-  "depth": "img/img_749fa2335a/depth.png",
-  "gaze": "img/img_749fa2335a/gaze.png",
-  "lineart": "img/img_749fa2335a/lineart.png"
+  "depth": "img/img_749fa2335a/depth.png?v=bd99211a",
+  "gaze": "img/img_749fa2335a/gaze.png?v=49bb6a73",
+  "lineart": "img/img_749fa2335a/lineart.png?v=7a69ec6a"
  },
  {
   "id": "img_3c9d14a6f7",
@@ -1020,8 +1020,8 @@ window.PAINTINGS = [
   "year": "c. 1610",
   "title": "A Basket with Flowers",
   "source": "Wikimedia Commons",
-  "painting": "img/img_3c9d14a6f7/painting.jpg",
-  "thumb": "img/img_3c9d14a6f7/thumb.jpg",
+  "painting": "img/img_3c9d14a6f7/painting.jpg?v=fb536f97",
+  "thumb": "img/img_3c9d14a6f7/thumb.jpg?v=d69db4aa",
   "w": 1274,
   "h": 862,
   "palette": [
@@ -1036,9 +1036,9 @@ window.PAINTINGS = [
    "#d4bf80",
    "#ad4d50"
   ],
-  "depth": "img/img_3c9d14a6f7/depth.png",
-  "gaze": "img/img_3c9d14a6f7/gaze.png",
-  "lineart": "img/img_3c9d14a6f7/lineart.png"
+  "depth": "img/img_3c9d14a6f7/depth.png?v=9d836067",
+  "gaze": "img/img_3c9d14a6f7/gaze.png?v=db0ca1c7",
+  "lineart": "img/img_3c9d14a6f7/lineart.png?v=cefeead4"
  },
  {
   "id": "img_515ea58a3b",
@@ -1046,8 +1046,8 @@ window.PAINTINGS = [
   "year": "1653",
   "title": "Forest Scene",
   "source": "Rijksmuseum",
-  "painting": "img/img_515ea58a3b/painting.jpg",
-  "thumb": "img/img_515ea58a3b/thumb.jpg",
+  "painting": "img/img_515ea58a3b/painting.jpg?v=e3c941ca",
+  "thumb": "img/img_515ea58a3b/thumb.jpg?v=fa888dcd",
   "w": 1400,
   "h": 1205,
   "palette": [
@@ -1062,9 +1062,9 @@ window.PAINTINGS = [
    "#a3aea9",
    "#5e5a43"
   ],
-  "depth": "img/img_515ea58a3b/depth.png",
-  "gaze": "img/img_515ea58a3b/gaze.png",
-  "lineart": "img/img_515ea58a3b/lineart.png"
+  "depth": "img/img_515ea58a3b/depth.png?v=3e9287bb",
+  "gaze": "img/img_515ea58a3b/gaze.png?v=bf0cabe4",
+  "lineart": "img/img_515ea58a3b/lineart.png?v=c7d1a6d4"
  },
  {
   "id": "img_5d05f994f2",
@@ -1072,8 +1072,8 @@ window.PAINTINGS = [
   "year": "1627",
   "title": "Portrait of Jochem Hendricksz Swartenhont",
   "source": "Rijksmuseum",
-  "painting": "img/img_5d05f994f2/painting.jpg",
-  "thumb": "img/img_5d05f994f2/thumb.jpg",
+  "painting": "img/img_5d05f994f2/painting.jpg?v=5b2a3dfe",
+  "thumb": "img/img_5d05f994f2/thumb.jpg?v=eb7156dc",
   "w": 1063,
   "h": 1400,
   "palette": [
@@ -1088,9 +1088,9 @@ window.PAINTINGS = [
    "#8e4c20",
    "#633419"
   ],
-  "depth": "img/img_5d05f994f2/depth.png",
-  "gaze": "img/img_5d05f994f2/gaze.png",
-  "lineart": "img/img_5d05f994f2/lineart.png"
+  "depth": "img/img_5d05f994f2/depth.png?v=539eb898",
+  "gaze": "img/img_5d05f994f2/gaze.png?v=ee3f09f7",
+  "lineart": "img/img_5d05f994f2/lineart.png?v=bc602156"
  },
  {
   "id": "img_36fc1406a6",
@@ -1098,8 +1098,8 @@ window.PAINTINGS = [
   "year": "1646",
   "title": "View of Arnhem",
   "source": "Wikimedia Commons",
-  "painting": "img/img_36fc1406a6/painting.jpg",
-  "thumb": "img/img_36fc1406a6/thumb.jpg",
+  "painting": "img/img_36fc1406a6/painting.jpg?v=fffd9059",
+  "thumb": "img/img_36fc1406a6/thumb.jpg?v=8771ab1c",
   "w": 1400,
   "h": 1185,
   "palette": [
@@ -1114,9 +1114,9 @@ window.PAINTINGS = [
    "#5b4020",
    "#1c1113"
   ],
-  "depth": "img/img_36fc1406a6/depth.png",
-  "gaze": "img/img_36fc1406a6/gaze.png",
-  "lineart": "img/img_36fc1406a6/lineart.png"
+  "depth": "img/img_36fc1406a6/depth.png?v=6c6777ae",
+  "gaze": "img/img_36fc1406a6/gaze.png?v=bac3bc54",
+  "lineart": "img/img_36fc1406a6/lineart.png?v=da3963ec"
  },
  {
   "id": "img_25cf0e24f3",
@@ -1124,8 +1124,8 @@ window.PAINTINGS = [
   "year": "1627",
   "title": "Portrait of a Man",
   "source": "Rijksmuseum",
-  "painting": "img/img_25cf0e24f3/painting.jpg",
-  "thumb": "img/img_25cf0e24f3/thumb.jpg",
+  "painting": "img/img_25cf0e24f3/painting.jpg?v=3f1588ef",
+  "thumb": "img/img_25cf0e24f3/thumb.jpg?v=50d0ea8c",
   "w": 1062,
   "h": 1400,
   "palette": [
@@ -1140,9 +1140,9 @@ window.PAINTINGS = [
    "#888277",
    "#5f5e59"
   ],
-  "depth": "img/img_25cf0e24f3/depth.png",
-  "gaze": "img/img_25cf0e24f3/gaze.png",
-  "lineart": "img/img_25cf0e24f3/lineart.png"
+  "depth": "img/img_25cf0e24f3/depth.png?v=7324ce5c",
+  "gaze": "img/img_25cf0e24f3/gaze.png?v=55da3225",
+  "lineart": "img/img_25cf0e24f3/lineart.png?v=f80c3441"
  },
  {
   "id": "img_79caaf7fef",
@@ -1150,8 +1150,8 @@ window.PAINTINGS = [
   "year": "1651",
   "title": "The Tomb of William the Silent in the Nieuwe Kerk in Delft",
   "source": "Wikimedia Commons",
-  "painting": "img/img_79caaf7fef/painting.jpg",
-  "thumb": "img/img_79caaf7fef/thumb.jpg",
+  "painting": "img/img_79caaf7fef/painting.jpg?v=af01646f",
+  "thumb": "img/img_79caaf7fef/thumb.jpg?v=a626e144",
   "w": 974,
   "h": 1400,
   "palette": [
@@ -1166,9 +1166,9 @@ window.PAINTINGS = [
    "#5b310f",
    "#bda88a"
   ],
-  "depth": "img/img_79caaf7fef/depth.png",
-  "gaze": "img/img_79caaf7fef/gaze.png",
-  "lineart": "img/img_79caaf7fef/lineart.png"
+  "depth": "img/img_79caaf7fef/depth.png?v=3f56db36",
+  "gaze": "img/img_79caaf7fef/gaze.png?v=a6eff0c2",
+  "lineart": "img/img_79caaf7fef/lineart.png?v=a341986b"
  },
  {
   "id": "img_1e826f3166",
@@ -1176,8 +1176,8 @@ window.PAINTINGS = [
   "year": "1671",
   "title": "Portrait of Daniel Niellius",
   "source": "Rijksmuseum",
-  "painting": "img/img_1e826f3166/painting.jpg",
-  "thumb": "img/img_1e826f3166/thumb.jpg",
+  "painting": "img/img_1e826f3166/painting.jpg?v=d0fe615f",
+  "thumb": "img/img_1e826f3166/thumb.jpg?v=a8f15c48",
   "w": 1169,
   "h": 1400,
   "palette": [
@@ -1192,9 +1192,9 @@ window.PAINTINGS = [
    "#695030",
    "#c9c08b"
   ],
-  "depth": "img/img_1e826f3166/depth.png",
-  "gaze": "img/img_1e826f3166/gaze.png",
-  "lineart": "img/img_1e826f3166/lineart.png"
+  "depth": "img/img_1e826f3166/depth.png?v=ed33ea37",
+  "gaze": "img/img_1e826f3166/gaze.png?v=7d47b75a",
+  "lineart": "img/img_1e826f3166/lineart.png?v=3fe8dab9"
  },
  {
   "id": "img_1cb300104f",
@@ -1202,8 +1202,8 @@ window.PAINTINGS = [
   "year": "1628",
   "title": "Ships off a Coast",
   "source": "Rijksmuseum",
-  "painting": "img/img_1cb300104f/painting.jpg",
-  "thumb": "img/img_1cb300104f/thumb.jpg",
+  "painting": "img/img_1cb300104f/painting.jpg?v=9d09c619",
+  "thumb": "img/img_1cb300104f/thumb.jpg?v=9749d24c",
   "w": 1400,
   "h": 746,
   "palette": [
@@ -1218,9 +1218,9 @@ window.PAINTINGS = [
    "#614020",
    "#7c5c32"
   ],
-  "depth": "img/img_1cb300104f/depth.png",
-  "gaze": "img/img_1cb300104f/gaze.png",
-  "lineart": "img/img_1cb300104f/lineart.png"
+  "depth": "img/img_1cb300104f/depth.png?v=b73c09d7",
+  "gaze": "img/img_1cb300104f/gaze.png?v=5ff076f2",
+  "lineart": "img/img_1cb300104f/lineart.png?v=159e0ae7"
  },
  {
   "id": "img_b0f43487ff",
@@ -1228,8 +1228,8 @@ window.PAINTINGS = [
   "year": "1656",
   "title": "Italian Landscape",
   "source": "Rijksmuseum",
-  "painting": "img/img_b0f43487ff/painting.jpg",
-  "thumb": "img/img_b0f43487ff/thumb.jpg",
+  "painting": "img/img_b0f43487ff/painting.jpg?v=96cd8bb1",
+  "thumb": "img/img_b0f43487ff/thumb.jpg?v=7ca5d1f7",
   "w": 1119,
   "h": 1400,
   "palette": [
@@ -1244,9 +1244,9 @@ window.PAINTINGS = [
    "#8c6b3c",
    "#778483"
   ],
-  "depth": "img/img_b0f43487ff/depth.png",
-  "gaze": "img/img_b0f43487ff/gaze.png",
-  "lineart": "img/img_b0f43487ff/lineart.png"
+  "depth": "img/img_b0f43487ff/depth.png?v=8faa33e7",
+  "gaze": "img/img_b0f43487ff/gaze.png?v=77f50e51",
+  "lineart": "img/img_b0f43487ff/lineart.png?v=790c17ec"
  },
  {
   "id": "img_e3c6e984a4",
@@ -1254,8 +1254,8 @@ window.PAINTINGS = [
   "year": "1664",
   "title": "Village Street",
   "source": "Rijksmuseum",
-  "painting": "img/img_e3c6e984a4/painting.jpg",
-  "thumb": "img/img_e3c6e984a4/thumb.jpg",
+  "painting": "img/img_e3c6e984a4/painting.jpg?v=e8811ec4",
+  "thumb": "img/img_e3c6e984a4/thumb.jpg?v=6e6f1b22",
   "w": 1400,
   "h": 1000,
   "palette": [
@@ -1270,8 +1270,8 @@ window.PAINTINGS = [
    "#c4a26e",
    "#89552c"
   ],
-  "depth": "img/img_e3c6e984a4/depth.png",
-  "gaze": "img/img_e3c6e984a4/gaze.png",
-  "lineart": "img/img_e3c6e984a4/lineart.png"
+  "depth": "img/img_e3c6e984a4/depth.png?v=38eb12a8",
+  "gaze": "img/img_e3c6e984a4/gaze.png?v=244bfb8c",
+  "lineart": "img/img_e3c6e984a4/lineart.png?v=84ca35d0"
  }
 ];

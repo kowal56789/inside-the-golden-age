@@ -17,6 +17,7 @@ Usage (models_env):
     python website_preview\\build_preview_data.py
 """
 import csv
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -75,6 +76,12 @@ def right_half(preview_path, out_path):
         im.crop((im.width - w, 0, im.width, im.height)).save(out_path, optimize=True)
 
 
+def versioned(path):
+    """Page address of an image, with a tag that changes when the image does (so browsers never show an old copy)."""
+    tag = hashlib.md5(path.read_bytes()).hexdigest()[:8]
+    return f"{path.relative_to(HERE).as_posix()}?v={tag}"
+
+
 def main():
     with open(ROOT / "okolors_palettes.csv", encoding="utf-8") as f:
         palettes = {r["id"]: [r[f"colour{i}"] for i in range(1, 11) if r.get(f"colour{i}")]
@@ -115,7 +122,7 @@ def main():
             if src.exists():
                 if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
                     right_half(src, dst)
-                have[key] = f"img/{pid}/{key}.png"
+                have[key] = versioned(dst)
 
         artist, title = describe(row)
         name = names.get(pid) or {"artist": artist, "year": "", "title": title,
@@ -126,8 +133,8 @@ def main():
             "year": name["year"],
             "title": name["title"],
             "source": name["source"],
-            "painting": f"img/{pid}/painting.jpg",
-            "thumb": f"img/{pid}/thumb.jpg",
+            "painting": versioned(painting),
+            "thumb": versioned(thumb),
             "w": w, "h": h,
             "palette": palettes.get(pid, []),
             **have,
