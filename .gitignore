@@ -41,3 +41,6 @@ desktop.ini
 # Upload copy
 upload/
 *.zip
+
+# Paintings cropped to remove the picture frame
+cropped_frames/

@@ -8,7 +8,7 @@ Inside the Golden Age is an interactive website that analyses Dutch 17th-century
 
 The project is intended for anyone interested in painting. No knowledge of art history or computer vision is required.
 
-**Status:** preliminary version. The five lenses are complete for 50 paintings. The painting tutorial is a prototype.
+**Status:** preliminary version. The five lenses are complete for 49 paintings. The painting tutorial is a prototype.
 
 ## Running the website
 

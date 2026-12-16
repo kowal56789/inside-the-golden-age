@@ -29,6 +29,8 @@ sys.path.insert(0, str(ROOT))
 from sample20 import load_sample  # noqa: E402
 
 N = 50
+SKIP = {"img_b0c55e9a7c"}         # paintings left out of the website
+CROPPED = ROOT / "cropped_frames"  # versions without the picture frame, <id>.jpg
 WEB_SIDE = 1400
 THUMB_SIDE = 480   # small copy for the landing mosaic and the gallery strip
 Image.MAX_IMAGE_PIXELS = None
@@ -84,6 +86,10 @@ def main():
     out = []
     for n, row in enumerate(load_sample(ROOT, N), 1):
         pid = row["id"]
+        if pid in SKIP:
+            continue
+        if (CROPPED / f"{pid}.jpg").exists():
+            row["path"] = CROPPED / f"{pid}.jpg"
         d = HERE / "img" / pid
         d.mkdir(parents=True, exist_ok=True)
 
