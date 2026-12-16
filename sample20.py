@@ -1,6 +1,6 @@
 """
 sample20.py - shared helper: the same 20 random paintings for every model test.
-Same rule as depth.py / palettes.py: manifest.csv, duplicates skipped, random.seed(42).
+Same rule as depth.py: manifest.csv, duplicates skipped, random.seed(42).
 """
 import csv
 import random
